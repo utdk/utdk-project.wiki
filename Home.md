@@ -2,6 +2,7 @@ This repository serves a dual purpose as the upstream for UT Drupal Kit sites ho
 
 ## Topics
 [Root composer.json](wiki/Root-composer.json)
+[Starting .gitignore directives](wiki/Starting-.gitignore-directives)
 
 ## Architectural decisions
 1. When an architectural choice is determined to be subjective, we try to match the convention established by Pantheon's [drupal-project](https://github.com/pantheon-upstreams/drupal-project), and secondarily to Drupal core's [drupal-project](https://github.com/drupal-composer/drupal-project). If we have a reason to diverge from that convention, we document it.

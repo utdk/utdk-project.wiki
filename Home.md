@@ -17,13 +17,13 @@ In practice, this typically means that any files that will be added by Composer 
 
 ## Root-level composer.json
 
-### name: utexas/utdk-project
+### "name": "utexas/utdk-project"
 This is a placeholder, and is nonfunctional in the codebase. Individual sites may change this for identification purposes. SaaS-type sites don't need to change this
 
-### version
+### "version": ""
 No version key is provided in the root-level `composer.json` file, as this file should reflect the state of the individual site, not the upstream. See the `version` key, below, contained in the `upstream-configuration` directory.
 
-### type: project
+### "type": "project"
 Defining this repository as a project makes it available for use with the `composer create-project` syntax. See https://getcomposer.org/doc/03-cli.md#create-project
 
 ### "license": ["GPL-2.0-or-later"]

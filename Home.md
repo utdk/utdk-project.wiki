@@ -1,5 +1,9 @@
 This repository serves a dual purpose as the upstream for UT Drupal Kit sites hosted on Pantheon as well as the starting point for generic UT Drupal Kit sites hosted elsewhere. Sites on Pantheon may use the provider's dashboard to create a site, and changes to this repository will automatically be available as upstream updates. Sites hosted elsewhere can retrieve this scaffolding by running `composer create-project utexas/utdk-project`; files directly contained in this repository are subsequently the responsibility of the developer for upkeep, as they cannot automatically retrieve changes made to this repository.
 
+## Architectural decisions
+1. We support a single template for both Pantheon and non-Pantheon sites. In practice, this means that non-Pantheon sites will start with some settings that are not relevant to their use; developers are expected/allowed to remove these pieces, per our documentation
+1. We package this template as a Composer `project` so that generic sites could make use of the `create-project` command (see "type", below).
+
 ## Pantheon upstream notes
 See Pantheon's full documentation at https://pantheon.io/docs/integrated-composer
 
@@ -78,3 +82,7 @@ This is a relatively low-impact inclusion. See https://getcomposer.org/doc/06-co
 
 ### require-dev "drush/drush": "^10"
 In contrast to Pantheon's composer project template, which includes `drush` as a regular requirement, we have moved this to `require-dev` so that it can be excluded with the `--no-dev` parameter. Developers who do not use Drush could remove this without any ill effects. We include it in our template so that contracts sites that we manage and which we expect to use Drush locally will have it available.
+
+## Upstream Configuration
+
+## Other files included in this repository

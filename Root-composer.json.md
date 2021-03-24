@@ -1,4 +1,28 @@
-This page describes each configuration component found in the root `composer.json`. This file is 
+This page describes each configuration component found in the root `composer.json` file. This file functions as a starting point for sites but will be customized, as needed, by sites. Developers may add contributed modules/themes/projects, change the Composer command behavior, and add site-specific metadata here. ITS has designed this starting point to avoid the need to make direct changes related to the UT Drupal Kit (see the "Upstream Configuration" page).
+
+- ["name": "utexas/utdk-project"](#-name----utexas-utdk-project-)
+- ["version": ""](#-version-----)
+- ["type": "project"](#-type----project-)
+- ["license": ["GPL-2.0-or-later"]](#-license-----gpl-20-or-later--)
+- ["repositories"](#-repositories-)
+- ["require"](#-require-)
+- ["conflict"](#-conflict-)
+- ["minimum-stability": "dev"](#-minimum-stability----dev-)
+- ["enable-patching": true](#-enable-patching---true)
+- [Core Composer Scaffold](#core-composer-scaffold)
+  * ["allowed-packages"](#-allowed-packages-)
+  * ["web-root": "./web"](#-web-root-----web-)
+- ["file-mapping"](#-file-mapping-)
+- [composer/installers "installer-paths"](#composer-installers--installer-paths-)
+- ["optimize-autoloader": true,](#-optimize-autoloader---true-)
+- ["preferred-install": "dist"](#-preferred-install----dist-)
+- [Platform "php": "7.4"](#platform--php----74-)
+- ["process-timeout": 0](#-process-timeout---0)
+- ["sort-packages": true](#-sort-packages---true)
+- [require-dev "drush/drush": "^10"](#require-dev--drush-drush-----10-)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 ### "name": "utexas/utdk-project"
 This is a placeholder, and is nonfunctional in the codebase. Individual sites may change this for identification purposes. SaaS-type sites don't need to change this

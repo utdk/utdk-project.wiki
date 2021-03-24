@@ -58,5 +58,23 @@ This tells scaffolding files where to be located. Other projects that leverage C
 
 Since we provide scaffolding in our own packages, which presume a `web/` docroot as well, developers who want to use a different docroot would need to manually add new f`ile-mapping`s to overwrite the ones our packages ship. For example, `utexas/utdk_profile`'s `composer.json` includes `file-mapping` settings that would place the favicon files in the `web/` docroot. Developers would need to copy all of those file mappings into their root-level `composer.json` and override the location.
 
-## composer/installers "installer-paths"
+### composer/installers "installer-paths"
 Composer provides a plugin, `composer/installers`, which allows sites to define where in the project composer packages should be placed. Our default definitions match the convention established in https://github.com/drupal-composer/drupal-project . This convention establishes that the site will use a `web/` document root. Developers can technically change this, but would need to do so in conjunction with changes to the Core Composer Scaffold location (see above).
+
+### "optimize-autoloader": true,
+This is a relatively low-impact inclusion. See https://getcomposer.org/doc/articles/autoloader-optimization.md
+
+### "preferred-install": "dist"
+This is a relatively low-impact inclusion. See https://getcomposer.org/doc/03-cli.md#install-i
+
+### Platform "php": "7.4"
+This PHP setting is different from setting a PHP minimum version requirement (which we do in upstream-configuration, and which other Composer packages do). It makes the installation act as if the local system is running the specified PHP version, rather than the version it actually has installed. Please read https://getcomposer.org/doc/06-config.md#platform
+
+### "process-timeout": 0
+This is a relatively low-impact inclusion. See https://getcomposer.org/doc/06-config.md#process-timeout
+
+### "sort-packages": true
+This is a relatively low-impact inclusion. See https://getcomposer.org/doc/06-config.md#sort-packages
+
+### require-dev "drush/drush": "^10"
+In contrast to Pantheon's composer project template, which includes `drush` as a regular requirement, we have moved this to `require-dev` so that it can be excluded with the `--no-dev` parameter. Developers who do not use Drush could remove this without any ill effects. We include it in our template so that contracts sites that we manage and which we expect to use Drush locally will have it available.

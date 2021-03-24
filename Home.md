@@ -6,7 +6,7 @@ This repository serves a dual purpose as the upstream for UT Drupal Kit sites ho
   * ["name": "utexas/utdk-project"](#name-utexasutdk-project)
   * ["version:" ""](#version)
   * ["type": "project"](#type-project)
-  * ["license": ["GPL-2.0-or-later"]](#-license-----gpl-20-or-later--)
+  * ["license": ["GPL-2.0-or-later"]](#license-gpl-20-or-later)
   * ["repositories"](#-repositories-)
   * ["require"](#-require-)
   * ["conflict"](#-conflict-)

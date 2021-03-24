@@ -5,7 +5,7 @@ This repository serves a dual purpose as the upstream for UT Drupal Kit sites ho
 ### "name": "utexas/utdk-project"
 This is a placeholder, and is nonfunctional in the codebase. Individual sites may change this for identification purposes. SaaS-type sites don't need to change this
 
-### "version" key
+### "version:" ""
 No version key is provided in the root-level `composer.json` file, as this file should reflect the state of the individual site, not the upstream. See the `version` key, below, contained in the `upstream-configuration` directory.
 
 ### "type": "project"
@@ -13,3 +13,17 @@ Defining this repository as a project makes it available for use with the `compo
 
 ### "license": ["GPL-2.0-or-later"]
 The GPL-2.0-or-later license is used to be compliant with Drupal Association licensing. See https://www.drupal.org/about/licensing
+
+### "repositories"
+1. The `repositories` key includes a reference to https://packages.drupal.org/8, which is Drupal's Packagist endpoint for core and contributed projects. See https://www.drupal.org/docs/develop/using-composer/using-packagesdrupalorg
+1. The `repositories` key includes a reference to `upstream-configuration` as a [local repository](https://getcomposer.org/doc/05-repositories.md#path). Its contents are located in this repository, in the `upstream-configuration` directory. That `composer.json` contains the main references to the UT Drupal Kit kernel. See more below.
+1. Individual sites are allowed to add more repository references, if needed.
+
+### "require"
+The initial `composer.json` for a site contains a single Composer requirement, "utexas/upstream-configuration": "*". This is a local repository that contains the main references to the UT Drupal Kit kernel. See more below. The asterisk means that any available version or branch is allowed; it does throw a warning when running `composer validate`, but follows the [pattern provided by Pantheon](https://github.com/pantheon-systems/drupal-project/blob/default/composer.json).
+
+### "conflict"
+This key can be used by developers to indicate incompatibility with certain versions of a package. See https://getcomposer.org/doc/04-schema.md#conflict . This key includes `"drupal/drupal": "*"` to establish that this repository has no conflicts with Drupal packages. 
+
+### "minimum-stability": "dev",
+We follow patterns provided by Pantheon and Drupal here. This setting effectively means that sites can require packages that are not yet marked as "stable". This includes branches as well as tags with `alpha`, `beta`, and `rc` parameters.

@@ -3,6 +3,7 @@ This repository serves a dual purpose as the upstream for UT Drupal Kit sites ho
 ## Architectural decisions
 1. We support a single template for both Pantheon and non-Pantheon sites. In practice, this means that non-Pantheon sites will start with some settings that are not relevant to their use; developers are expected/allowed to remove these pieces, per our documentation
 1. We package this template as a Composer `project` so that generic sites could make use of the `create-project` command (see "type", below).
+1. When an architectural choice is determined to be subjective, we try to match the convention established by Pantheon's [drupal-project](https://github.com/pantheon-upstreams/drupal-project), and secondarily to Drupal core's [drupal-project](https://github.com/drupal-composer/drupal-project). If we have a reason to diverge from that convention, we document it.
 
 ## Pantheon upstream notes
 See Pantheon's full documentation at https://pantheon.io/docs/integrated-composer

@@ -33,5 +33,19 @@ The initial `composer.json` for a site contains a single Composer requirement, "
 ### "conflict"
 This key can be used by developers to indicate incompatibility with certain versions of a package. See https://getcomposer.org/doc/04-schema.md#conflict . This key includes `"drupal/drupal": "*"` to establish that this repository has no conflicts with Drupal packages. 
 
-### "minimum-stability": "dev",
+### "minimum-stability": "dev"
 We follow patterns provided by Pantheon and Drupal here. This setting effectively means that sites can require packages that are not yet marked as "stable". This includes branches as well as tags with `alpha`, `beta`, and `rc` parameters.
+
+### "enable-patching": true
+This configuration is required so that required dependencies may, themselves, leverage `composer-patches` and apply patches to other packages. Currently, we apply patches via `utexas/utdk_profile`.
+
+## Drupal Scaffold's "allowed-packages"
+This configuration key relates to [Drupal scaffold](https://github.com/drupal-composer/drupal-scaffold), a Composer plugin that facilitates adding files such as the `index.php`, `.htaccess` and `settings.php` to the codebase. These files are typically included in the `.gitignore` file, as they are considered parts of the site build that should not be directly manipulated at the site level. In other words, they are like individual files or directories that have the same Composer relationship to the codebase as a package added as a requirement.
+
+We include the following allowed packages:
+
+- `"pantheon-systems/drupal-integrations"` -- adds Pantheon bits, like the `settings.pantheon.php` file
+- `utexas/utdk_profile"` -- adds favicons, as well as a `settings.php` file, if none exists
+- `utexas/upstream-configuration` -- does not currently add files on its own, but is included here so that it can delegate scaffolding permission to other packages in the future.
+
+### "web-root": "./web"

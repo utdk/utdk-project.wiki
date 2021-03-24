@@ -39,8 +39,10 @@ We follow patterns provided by Pantheon and Drupal here. This setting effectivel
 ### "enable-patching": true
 This configuration is required so that required dependencies may, themselves, leverage `composer-patches` and apply patches to other packages. Currently, we apply patches via `utexas/utdk_profile`.
 
-## Drupal Scaffold's "allowed-packages"
-This configuration key relates to [Drupal scaffold](https://github.com/drupal-composer/drupal-scaffold), a Composer plugin that facilitates adding files such as the `index.php`, `.htaccess` and `settings.php` to the codebase. These files are typically included in the `.gitignore` file, as they are considered parts of the site build that should not be directly manipulated at the site level. In other words, they are like individual files or directories that have the same Composer relationship to the codebase as a package added as a requirement.
+### Core Composer Scaffold
+
+#### "allowed-packages"
+This configuration key relates to Drupal's [Core Composer Scaffold](https://github.com/drupal/core-composer-scaffold), a Composer plugin that facilitates adding files such as the `index.php`, `.htaccess` and `settings.php` to the codebase. These files are typically included in the `.gitignore` file, as they are considered parts of the site build that should not be directly manipulated at the site level. In other words, they are like individual files or directories that have the same Composer relationship to the codebase as a package added as a requirement.
 
 We include the following allowed packages:
 
@@ -48,4 +50,13 @@ We include the following allowed packages:
 - `utexas/utdk_profile"` -- adds favicons, as well as a `settings.php` file, if none exists
 - `utexas/upstream-configuration` -- does not currently add files on its own, but is included here so that it can delegate scaffolding permission to other packages in the future.
 
-### "web-root": "./web"
+#### "web-root": "./web"
+This is a Drupal Scaffold-specific metadata key that can be referenced in the file mapping (below). See more at https://github.com/drupal/core-composer-scaffold#defining-project-locations
+
+### "file-mapping"
+This tells scaffolding files where to be located. Other projects that leverage Core Composer Scaffold may also define file mapping, as we do in `utexas/utdk_profile`. See more at https://github.com/drupal/core-composer-scaffold#defining-scaffold-files
+
+Since we provide scaffolding in our own packages, which presume a `web/` docroot as well, developers who want to use a different docroot would need to manually add new f`ile-mapping`s to overwrite the ones our packages ship. For example, `utexas/utdk_profile`'s `composer.json` includes `file-mapping` settings that would place the favicon files in the `web/` docroot. Developers would need to copy all of those file mappings into their root-level `composer.json` and override the location.
+
+## composer/installers "installer-paths"
+Composer provides a plugin, `composer/installers`, which allows sites to define where in the project composer packages should be placed. Our default definitions match the convention established in https://github.com/drupal-composer/drupal-project . This convention establishes that the site will use a `web/` document root. Developers can technically change this, but would need to do so in conjunction with changes to the Core Composer Scaffold location (see above).

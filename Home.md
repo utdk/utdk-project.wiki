@@ -1,29 +1,5 @@
 This repository serves a dual purpose as the upstream for UT Drupal Kit sites hosted on Pantheon as well as the starting point for generic UT Drupal Kit sites hosted elsewhere. Sites on Pantheon may use the provider's dashboard to create a site, and changes to this repository will automatically be available as upstream updates. Sites hosted elsewhere can retrieve this scaffolding by running `composer create-project utexas/utdk-project`; files directly contained in this repository are subsequently the responsibility of the developer for upkeep, as they cannot automatically retrieve changes made to this repository.
 
-- [Pantheon upstream notes](#pantheon-upstream-notes)
-  * [Pantheon requires a 'clean' first commit](#pantheon-requires-a--clean--first-commit)
-- [Root-level composer.json](#root-level-composerjson)
-  * ["name": "utexas/utdk-project"](#name-utexasutdk-project)
-  * ["version:" ""](#version)
-  * ["type": "project"](#type-project)
-  * ["license": ["GPL-2.0-or-later"]](#license-gpl-20-or-later)
-  * ["repositories"](#-repositories-)
-  * ["require"](#-require-)
-  * ["conflict"](#-conflict-)
-  * ["minimum-stability": "dev"](#-minimum-stability----dev-)
-  * ["enable-patching": true](#-enable-patching---true)
-  * [Core Composer Scaffold](#core-composer-scaffold)
-    + ["allowed-packages"](#-allowed-packages-)
-    + ["web-root": "./web"](#-web-root-----web-)
-  * ["file-mapping"](#-file-mapping-)
-  * [composer/installers "installer-paths"](#composer-installers--installer-paths-)
-  * ["optimize-autoloader": true,](#-optimize-autoloader---true-)
-  * ["preferred-install": "dist"](#-preferred-install----dist-)
-  * [Platform "php": "7.4"](#platform--php----74-)
-  * ["process-timeout": 0](#-process-timeout---0)
-  * ["sort-packages": true](#-sort-packages---true)
-  * [require-dev "drush/drush": "^10"](#require-dev--drush-drush-----10-)
-
 ## Pantheon upstream notes
 See Pantheon's full documentation at https://pantheon.io/docs/integrated-composer
 

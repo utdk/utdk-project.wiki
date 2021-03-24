@@ -3,7 +3,7 @@ This repository serves a dual purpose as the upstream for UT Drupal Kit sites ho
 - [Pantheon upstream notes](#pantheon-upstream-notes)
   * [Pantheon requires a 'clean' first commit](#pantheon-requires-a--clean--first-commit)
 - [Root-level composer.json](#root-level-composerjson)
-  * ["name": "utexas/utdk-project"](#name-utexas-utdk-project)
+  * ["name": "utexas/utdk-project"](#name-utexasutdk-project)
   * ["version:" ""](#version)
   * ["type": "project"](#type-project)
   * ["license": ["GPL-2.0-or-later"]](#-license-----gpl-20-or-later--)

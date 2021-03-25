@@ -1,3 +1,25 @@
-**dynamic composer based scaffolding**:
+## dynamic Composer based scaffolding (CBS)
+### Files are provided by a scaffolding-enabled package (**Package doing scaffolding**) to another package (**Package being scaffolded**) which holds the scaffolding package as a dependency (or is itself the scaffolding package).
+#### Source: Package doing scaffolding
+#### Destination: Package being scaffolded (Site specific repository)
+#### Update: Files are automatically re-scaffolded any time that the Composer update or install events are fired (see [plugin code](https://github.com/drupal/core-composer-scaffold/blob/4825cb5234c28dff79ad298db582dfb23ff4ca59/Plugin.php#L54-L61)). Note that the Composer events in question should be fired by the PBS update procedure listed below.
+#### VCS: Generally avoided
+1. Commonly provided by the [core-composer-scaffold](https://github.com/drupal/core-composer-scaffold) Composer plugin
+1. General guidelines as provided by the plugin (see [Managing Scaffold Files](https://github.com/drupal/core-composer-scaffold#managing-scaffold-files))
+    - >Scaffold files should be treated the same way that the `vendor` directory is handled.
+1. Functional highlights ([core-composer-scaffold](https://github.com/drupal/core-composer-scaffold))
+    - **Package being scaffolded**: 
+        - Prevent files from being overwritten by the "package doing scaffolding" (see [Excluding Scaffolding Files](https://github.com/drupal/core-composer-scaffold#excluding-scaffold-files))
+        - By default, files that are successfully scaffolded will be automatically added to the root `.gitignore` file. (see [gitignore](https://github.com/drupal/core-composer-scaffold#gitignore))
+    - **Package doing scaffolding**:
+        - Files can be determined to be only scaffolded once and not overwritten by subsequent updates (see [Overwrite](https://github.com/drupal/core-composer-scaffold#overwrite))
+    - **Package being scaffolded**/**Package doing scaffolding**:
+        - The permission to write scaffolding files can be delegated to individual dependencies, which can also delegate scaffolding permission to individual dependencies, ad nauseum (see [Defining Project Locations](https://github.com/drupal/core-composer-scaffold#defining-project-locations))
 
-**dynamic Pantheon upstream based scaffolding**:
+
+## dynamic Pantheon upstream based scaffolding (PBS)
+### Files are provided in an "upstream repository" already in place in the manner of a starter template.
+#### Source: Pantheon upstream repository
+#### Destination: Site specific repository
+#### Update: Files are updated any time that the **Pantheon upstream repository** is updated and a code update is initialized by a Pantheon user with sufficient permissions. This may be accomplished via the Pantheon Dashboard GUI or through terminus CLI commands.
+#### VCS: Generally assured by Pantheon upstream update scripts?

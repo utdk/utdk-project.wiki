@@ -12,7 +12,7 @@
         - Prevent files from being overwritten by the "package doing scaffolding" (see [Excluding Scaffolding Files](https://github.com/drupal/core-composer-scaffold#excluding-scaffold-files))
         - By default, files that are successfully scaffolded will be automatically added to an appropriate `.gitignore` file relative to their location. (see [gitignore](https://github.com/drupal/core-composer-scaffold#gitignore))
     - **Package doing scaffolding**:
-        - Files can be determined to be only scaffolded once and not overwritten by subsequent updates (see [Overwrite](https://github.com/drupal/core-composer-scaffold#overwrite))
+        - Files can be determined to be scaffolded once, not added to a `.gitignore` file and not overwritten by subsequent updates (see [Overwrite](https://github.com/drupal/core-composer-scaffold#overwrite))
     - **Package being scaffolded**/**Package doing scaffolding**:
         - The permission to write scaffolding files can be delegated to individual dependencies, which can also delegate scaffolding permission to individual dependencies, ad nauseum (see [Defining Project Locations](https://github.com/drupal/core-composer-scaffold#defining-project-locations))
 

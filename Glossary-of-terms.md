@@ -10,7 +10,7 @@
 1. Functional highlights ([core-composer-scaffold](https://github.com/drupal/core-composer-scaffold))
     - **Package being scaffolded**: 
         - Prevent files from being overwritten by the "package doing scaffolding" (see [Excluding Scaffolding Files](https://github.com/drupal/core-composer-scaffold#excluding-scaffold-files))
-        - By default, files that are successfully scaffolded will be automatically added to the root `.gitignore` file. (see [gitignore](https://github.com/drupal/core-composer-scaffold#gitignore))
+        - By default, files that are successfully scaffolded will be automatically added to an appropriate `.gitignore` file relative to their location. (see [gitignore](https://github.com/drupal/core-composer-scaffold#gitignore))
     - **Package doing scaffolding**:
         - Files can be determined to be only scaffolded once and not overwritten by subsequent updates (see [Overwrite](https://github.com/drupal/core-composer-scaffold#overwrite))
     - **Package being scaffolded**/**Package doing scaffolding**:

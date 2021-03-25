@@ -15,5 +15,5 @@ Or, without `utexas/utdk_localdev`:
 ```
 composer create-project utexas/utdk-project mysite --stability=dev --remove-vcs
 fin init
-fin drush si utexas -y
+Go to http://mysite.docksal and install via the UI
 ```

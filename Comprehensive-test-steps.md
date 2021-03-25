@@ -2,7 +2,7 @@ This document includes steps for testing based on scenarios identified in https:
 
 
 ## A developer can locally scaffold and install a fully functional codebase
-(With Docksal/Docker):
+(With Docksal):
 
 ```
 composer create-project utexas/utdk-project mysite --stability=dev --remove-vcs

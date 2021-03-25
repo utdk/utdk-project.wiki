@@ -9,3 +9,10 @@ composer create-project utexas/utdk-project mysite --stability=dev --remove-vcs
 composer require utexas/utdk_localdev
 fin init && fin init-site --wcs
 ```
+
+Or, without `utexas/utdk_localdev`:
+```
+composer create-project utexas/utdk-project mysite --stability=dev --remove-vcs
+fin init
+fin drush si utexas -y
+```

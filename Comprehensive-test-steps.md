@@ -10,10 +10,8 @@ composer require utexas/utdk_localdev
 fin init && fin init-site --wcs
 ```
 
-Or, without `utexas/utdk_localdev`:
+Without specified local tooling:
 
-```
-composer create-project utexas/utdk-project mysite --stability=dev --remove-vcs
-fin init
-Go to http://mysite.docksal and install via the UI
-```
+1. Run `composer create-project utexas/utdk-project mysite --stability=dev --remove-vcs`
+1. Use the local web environment tooling of your choice to provide a web host and database connection
+1. Go to http://mysite.docksal and install via the UI

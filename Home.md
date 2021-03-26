@@ -1,7 +1,8 @@
 This repository serves a dual purpose as the upstream for UT Drupal Kit sites hosted on Pantheon as well as the starting point for generic UT Drupal Kit sites hosted elsewhere. Sites on Pantheon may use the provider's dashboard to create a site, and changes to this repository will automatically be available as upstream updates. Sites hosted elsewhere can retrieve this scaffolding by running `composer create-project utexas/utdk-project`; files directly contained in this repository are subsequently the responsibility of the developer for upkeep, as they cannot automatically retrieve changes made to this repository.
 
 ## Topics
-- [Architectural decisions](wiki/Architectural-decisions)
+- [Architecture decisions](wiki/Architecture-decisions)
+- [Comprehensive test scenarios](wiki/Comprehensive-test-scenarios)
 - [Root composer.json](wiki/Root-composer.json)
 - [Starting .gitignore directives](wiki/Starting-.gitignore-directives)
 - [The settings.php approach](wiki/The-settings.php-approach)

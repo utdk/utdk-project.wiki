@@ -16,3 +16,14 @@ fin init && fin init-site --wcs
 1. Run `composer create-project utexas/utdk-project mysite --stability=dev --remove-vcs`
 1. Use the local web environment tooling of your choice to provide a web host and database connection
 1. Go to http://mysite.docksal and install via the UI
+
+## Remove all Pantheon components from template and not have them reappear
+
+Directly after creating your initial project with `composer create-project utexas/utdk-project`:
+
+```
+rm pantheon.upstream.yml
+(cd upstream-configuration && composer remove pantheon-systems/drupal-integrations --no-update)
+composer config --json extra.drupal-scaffold.allowed-packages '["utexas/utdk_profile"]'
+composer config --json extra.drupal-scaffold.file-mapping '{"[project-root]/.editorconfig": false, "[project-root]/.gitattributes": false}'
+```

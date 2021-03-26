@@ -2,7 +2,7 @@ This document includes steps for testing based on scenarios identified in https:
 
 - [Generic development](#generic-development)
   * [Locally scaffold and install a fully functional codebase](#locally-scaffold-and-install-a-fully-functional-codebase)
-- [Remove all Pantheon components from template and not have them reappear](#remove-all-pantheon-components-from-template-and-not-have-them-reappear)
+  * [Remove all Pantheon components from template and not have them reappear](#remove-all-pantheon-components-from-template-and-not-have-them-reappear)
 
 
 ## Generic development

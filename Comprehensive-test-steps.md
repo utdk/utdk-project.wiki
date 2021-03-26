@@ -1,7 +1,8 @@
 This document includes steps for testing based on scenarios identified in https://docs.google.com/spreadsheets/d/1Bz3I8ruuuq2uaMciUClSJyVJ2wQfX3KuDBmCDUys7Vg/edit#gid=0
 
+## Generic development
 
-## A developer can locally scaffold and install a fully functional codebase
+### Locally scaffold and install a fully functional codebase
 (With Docksal):
 
 ```

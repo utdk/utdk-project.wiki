@@ -1,5 +1,24 @@
 This document includes steps for testing based on scenarios identified in https://docs.google.com/spreadsheets/d/1Bz3I8ruuuq2uaMciUClSJyVJ2wQfX3KuDBmCDUys7Vg/edit#gid=0
 
+- [Developer building a site on Pantheon](#developer-building-a-site-on-pantheon)
+  * [Add all UTexas-provided add-ons to a site via Composer commands on the command line](#add-all-utexas-provided-add-ons-to-a-site-via-composer-commands-on-the-command-line)
+  * [Integrate Enterprise Login via UTexas provided tools](#integrate-enterprise-login-via-utexas-provided-tools)
+  * [Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands](#add-non-utexas-dependencies--such-as-a-drupal-contributed-module--via-composer-commands)
+  * [Apply a UT Drupal Kit upstream update via the Pantheon Dashboard](#apply-a-ut-drupal-kit-upstream-update-via-the-pantheon-dashboard)
+  * [Apply an update to a root-level dependency I added, via the Pantheon dashboard, separate from updating the UT Drupal Kit, even with a pending Kit update](#apply-an-update-to-a-root-level-dependency-i-added--via-the-pantheon-dashboard--separate-from-updating-the-ut-drupal-kit--even-with-a-pending-kit-update)
+  * [Modify root-level Composer configuration settings](#modify-root-level-composer-configuration-settings)
+  * [Version custom code (theme, module, library) and version it in the codebase without changing the default gitignore](#version-custom-code--theme--module--library--and-version-it-in-the-codebase-without-changing-the-default-gitignore)
+  * [Add Composer components of type "drupal-custom-module" and "drupal-custom-theme"](#add-composer-components-of-type--drupal-custom-module--and--drupal-custom-theme-)
+- [Developer building a site on a Generic platform](#developer-building-a-site-on-a-generic-platform)
+  * [Locally scaffold and install a fully functional codebase](#locally-scaffold-and-install-a-fully-functional-codebase)
+  * [Remove all Pantheon components from template and not have them reappear](#remove-all-pantheon-components-from-template-and-not-have-them-reappear)
+  * [Change PHP version requirement](#change-php-version-requirement)
+- [WCMS Steward](#wcms-steward)
+  * [Migrate an existing UTDK3 site to Integrated Composer](#migrate-an-existing-utdk3-site-to-integrated-composer)
+  * [Make a change to pantheon.upstream.yml and settings.php and have it available to all Pantheon sites](#make-a-change-to-pantheonupstreamyml-and-settingsphp-and-have-it-available-to-all-pantheon-sites)
+  * [Add arbitrary scaffolding files that are not currently defined in the root-level composer.json file](#add-arbitrary-scaffolding-files-that-are-not-currently-defined-in-the-root-level-composerjson-file)
+  * [Apply patches to Composer-based assets via composer-patches](#apply-patches-to-composer-based-assets-via-composer-patches)
+
 ## Developer building a site on Pantheon 
 
 ### Add all UTexas-provided add-ons to a site via Composer commands on the command line

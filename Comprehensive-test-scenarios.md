@@ -1,5 +1,6 @@
 This document includes steps for testing based on scenarios identified in https://docs.google.com/spreadsheets/d/1Bz3I8ruuuq2uaMciUClSJyVJ2wQfX3KuDBmCDUys7Vg/edit#gid=0
 
+### Contents
 - [Developer building a site on Pantheon](#developer-building-a-site-on-pantheon)
   * [Add all UTexas-provided add-ons to a site via Composer commands on the command line](#add-all-utexas-provided-add-ons-to-a-site-via-composer-commands-on-the-command-line)
   * [Integrate Enterprise Login via UTexas provided tools](#integrate-enterprise-login-via-utexas-provided-tools)

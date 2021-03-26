@@ -1,0 +1,17 @@
+## Architectural decisions
+1. When an architectural choice is determined to be subjective, we try to match the convention established by Pantheon's [drupal-project](https://github.com/pantheon-upstreams/drupal-project), and secondarily to Drupal core's [drupal-project](https://github.com/drupal-composer/drupal-project). If we have a reason to diverge from that convention, we document it.
+1. We maintain a single template for both Pantheon and non-Pantheon sites. In practice, this means that non-Pantheon sites will start with some settings that are not relevant to their use; developers are expected/allowed to remove these pieces, per our documentation
+1. We package this template as a Composer `project` so that generic sites could make use of the `create-project` command (see "type", below).
+1. We make the UT Drupal Kit composer project template and each of our UT Drupal Kit elements available publicly via Packagist at https://packagist.org/packages/utexas/ . This decision was largely motivated by infrastructure limitations on Pantheon in 2021.
+1. We place `drush/drush` in `require-dev`, contrary to Pantheon's model which places it in `require`.
+1. We do not include `discard-changes:true` thereby defaulting to `false`, under the principle of "do no harm."
+1. We add `enable-patches:true`, which is not in the Pantheon model. We agree that it is necessary for `utdk_profile` a dependent requirement to apply patches.
+1. We leave in [pantheon-preproduction.services.yml](https://github.austin.utexas.edu/eis1-wcs/utdk-project/blob/master/composer.json#L42) so that it is immediately available in non-live Pantheon environments.
+1. We set PHP 7.4 as the default version in `pantheon.upstream.yml` as well as the `platform` setting in default `composer.json` files. We need to document that developers, for example, on UT Web, will want to change the `platform` setting.
+1. We add `process-timeout: 0` for reducing potential build failures.
+1. We add `pantheon.upstream.yml` as part of the repository directly, rather than scaffolded, so that Pantheon sites can receive updates to the upstream settings by 1-click updates, and non-Pantheon sites can simply remove the file and not worry about it showing up again through scaffolding logic.
+1. We add `settings.php` as part of the repository directly, rather than scaffolded with appended includes, so that Pantheon sites can receive updates to settings.php by 1-click updates. We need to loudly document for developers who are building generic sites that the pattern we are recommending is NOT to touch `settings.php` and rather to put all site-specific configuration in `settings.site.php`.
+1. We follow the `drupal-composer/drupal-project` model of installer paths `modules/contrib`, `themes/contrib`. @JACARD has noted that Pantheon's choice for `modules/composer` was to ease the migration of sites from non Integrated Composer codebases, which doesn't necessarily apply to us.
+1. We follow Pantheon's approach to set `composer-exit-on-patch-failure": true` so that SaaS-based site updates **will** fail if a patch we provide does not apply
+1. Further research & discussion is needed on whether we want to use the drupal/core scaffold version of [.editorconfig](https://github.com/drupal/core/blob/8.9.x/assets/scaffold/files/editorconfig)
+1. Further research & discussion is needed on whether we want to externally-scaffold `.gitattributes` so that non-Pantheon-upstream sites can inherit changes we make

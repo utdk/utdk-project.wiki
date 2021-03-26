@@ -23,6 +23,8 @@ Directly after creating your initial project with `composer create-project utexa
 
 ```
 rm pantheon.upstream.yml
+rm web/sites/default/default.services.pantheon.preproduction.yml
+rm web/sites/default/settings.pantheon.php
 (cd upstream-configuration && composer remove pantheon-systems/drupal-integrations --no-update)
 composer config --json extra.drupal-scaffold.allowed-packages '["utexas/utdk_profile"]'
 composer config --json extra.drupal-scaffold.file-mapping '{"[project-root]/.editorconfig": false, "[project-root]/.gitattributes": false}'

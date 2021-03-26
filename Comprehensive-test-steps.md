@@ -22,7 +22,7 @@ fin init && fin init-site --wcs
 1. Use the local web environment tooling of your choice to provide a web host and database connection
 1. Go to http://mysite.docksal and install via the UI
 
-## Remove all Pantheon components from template and not have them reappear
+### Remove all Pantheon components from template and not have them reappear
 
 Directly after creating your initial project with `composer create-project utexas/utdk-project`:
 

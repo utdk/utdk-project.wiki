@@ -21,8 +21,9 @@ In practice, this typically means that any files that will be added by Composer 
 
 ## Testing
 - @rh34438 is looking at this requirement: "Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands"
-: 
+
 Testing steps:
+
 git clone git@github.austin.utexas.edu:eis1-wcs/utdk-project.git && cd utdk-project
 composer require drupal/feed_block:1.1.0
 

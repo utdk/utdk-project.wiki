@@ -34,7 +34,7 @@ This document includes steps for testing based on scenarios identified in https:
 ### Integrate Enterprise Login via UTexas provided tools
 
 1. `composer require utexas/pantheon_saml_integration "^1.0"`
-1. Contact ITS to complete integration step on Pantheon
+1. Put SAML assets in filesystem in specified place (ITS only; see https://wikis.utexas.edu/display/WCMS/Setting+Up+SAML+on+a+Drupal+9+Site )
 1. `drush en utexas_saml_auth_helper`
 
 ### Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands

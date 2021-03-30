@@ -21,3 +21,4 @@ In practice, this typically means that any files that will be added by Composer 
 
 ## Testing
 @rh34438 is looking at this requirement: "Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands"
+@lar3597 is looking at: "Integrate Enterprise Login via UTexas provided tools"

@@ -19,3 +19,4 @@ For a Pantheon upstream to successfully provision the initial commit of a site, 
 
 In practice, this typically means that any files that will be added by Composer must also be included in the `.gitignore`. For example, we add a favicon package via `utdk_profile`, and we accordingly add these files to the `.gitignore`. Similarly, any modules/themes added by Composer have their installation path present in the `.gitignore`. 
 
+@rh34438 is looking at this requirement: "Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands"

@@ -21,4 +21,18 @@ In practice, this typically means that any files that will be added by Composer 
 
 ## Testing
 - @rh34438 is looking at this requirement: "Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands"
+: 
+Testing steps:
+git clone git@github.austin.utexas.edu:eis1-wcs/utdk-project.git && cd utdk-project
+composer require drupal/feed_block:1.1.0
+
+Cloned the UTDK3-project repo
+Noted: in web/sites/default only settings.php
+ran composer require drupal/feed_block:1.1.0 in root
+
+Now web has new directories: core, modules w/contrib (were feed_block is), profiles like you’d expect (profiles/contrib/utexas…), sites (w/ default and default.services…, and settings.pantheon.php, example…), themes (with contrib…), numerous other files- looks like a normal regular installation
+
+git status shows composer.json (in root) has changed and composer.lock file is new untracked 
+The require section now has "drupal/feed_block": "1.1.0",
+
 - @lar3597 is looking at: "Integrate Enterprise Login via UTexas provided tools"

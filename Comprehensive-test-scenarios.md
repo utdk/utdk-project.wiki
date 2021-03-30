@@ -33,6 +33,10 @@ This document includes steps for testing based on scenarios identified in https:
 
 ### Integrate Enterprise Login via UTexas provided tools
 
+1. `composer require utexas/pantheon_saml_integration "^1.0"`
+1. Contact ITS to complete integration step on Pantheon
+1. `drush en utexas_saml_auth_helper`
+
 ### Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands
 
 ### Apply a UT Drupal Kit upstream update via the Pantheon Dashboard

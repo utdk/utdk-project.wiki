@@ -9,7 +9,7 @@ This document includes steps for testing based on scenarios identified in https:
   * [Apply an update to a root-level dependency I added, via the Pantheon dashboard, separate from updating the UT Drupal Kit, even with a pending Kit update](#apply-an-update-to-a-root-level-dependency-i-added--via-the-pantheon-dashboard--separate-from-updating-the-ut-drupal-kit--even-with-a-pending-kit-update)
   * [Modify root-level Composer configuration settings](#modify-root-level-composer-configuration-settings)
   * [Version custom code (theme, module, library) and version it in the codebase without changing the default gitignore](#version-custom-code--theme--module--library--and-version-it-in-the-codebase-without-changing-the-default-gitignore)
-  * [Add Composer components of type "drupal-custom-module" and "drupal-custom-theme"](wiki/Comprehensive-test-scenarios#add-composer-components-of-type-drupal-custom-module-and-drupal-custom-theme)
+  * [Add Composer components of type "drupal-custom-module" and "drupal-custom-theme"](#add-composer-components-of-type-drupal-custom-module-and-drupal-custom-theme)
 - [Developer building a site on a Generic platform](#developer-building-a-site-on-a-generic-platform)
   * [Locally scaffold and install a fully functional codebase](#locally-scaffold-and-install-a-fully-functional-codebase)
   * [Remove all Pantheon components from template and not have them reappear](#remove-all-pantheon-components-from-template-and-not-have-them-reappear)

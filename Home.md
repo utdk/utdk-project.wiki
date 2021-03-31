@@ -37,3 +37,4 @@ git status shows composer.json (in root) has changed and composer.lock file is n
 The require section now has "drupal/feed_block": "1.1.0",
 
 - @lar3597 is looking at: "Integrate Enterprise Login via UTexas provided tools"
+- @rh34438 is looking at: "Create and install a new Drupal Kit site via the Pantheon dashboard"

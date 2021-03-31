@@ -49,6 +49,11 @@ This document includes steps for testing based on scenarios identified in https:
 ### Version custom code (theme, module, library) and version it in the codebase without changing the default gitignore
 
 ### Add Composer components of type "drupal-custom-module" and "drupal-custom-theme"
+(We made the decision to install our ITS-provided modules, themes, and profiles as "custom" code. Therefore, steps to verify this are...)
+```
+composer create-project utexas/utdk-project --stability=dev --remove-vcs --no-install && cd utdk-project
+composer require utexas/utprof:dev-develop
+```
 
 
 ## Developer building a site on a Generic platform

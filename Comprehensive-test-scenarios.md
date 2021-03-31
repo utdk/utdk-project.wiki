@@ -36,6 +36,7 @@ This document includes steps for testing based on scenarios identified in https:
 1. `composer require utexas/pantheon_saml_integration "^1.0"`
 1. Put SAML assets in filesystem in specified place (ITS only; see https://wikis.utexas.edu/display/WCMS/Setting+Up+SAML+on+a+Drupal+9+Site )
 1. `drush en utexas_saml_auth_helper`
+1. Go to `admin/config/people/simplesamlphp_auth`, check the `Activate authentication via SimpleSAMLphp` checkbox and save the change.
 
 ### Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands
 

@@ -45,6 +45,18 @@ This document includes steps for testing based on scenarios identified in https:
 ### Apply an update to a root-level dependency I added, via the Pantheon dashboard, separate from updating the UT Drupal Kit, even with a pending Kit update
 
 ### Modify root-level Composer configuration settings
+Example 1: Add a repository endpoint
+
+```
+composer config repositories.asset-packagist composer https://asset-packagist.org
+```
+
+Example 2: Override staring point configuration
+
+```
+composer config optimize-autoloader false
+```
+
 
 ### Version custom code (theme, module, library) and version it in the codebase without changing the default gitignore
 

@@ -20,14 +20,13 @@ For a Pantheon upstream to successfully provision the initial commit of a site, 
 In practice, this typically means that any files that will be added by Composer must also be included in the `.gitignore`. For example, we add a favicon package via `utdk_profile`, and we accordingly add these files to the `.gitignore`. Similarly, any modules/themes added by Composer have their installation path present in the `.gitignore`. 
 
 ## Testing
-- @rh34438 is looking at this requirement: "Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands"
+**@rh34438 is looking at this requirement: "Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands"**
 
 Testing steps:
+* git clone git@github.austin.utexas.edu:eis1-wcs/utdk-project.git && cd utdk-project
+* composer require drupal/feed_block:1.1.0
+* Cloned the UTDK3-project repo
 
-git clone git@github.austin.utexas.edu:eis1-wcs/utdk-project.git && cd utdk-project
-composer require drupal/feed_block:1.1.0
-
-Cloned the UTDK3-project repo
 Noted: in web/sites/default only settings.php
 ran composer require drupal/feed_block:1.1.0 in root
 
@@ -36,4 +35,12 @@ Now web has new directories: core, modules w/contrib (were feed_block is), profi
 git status shows composer.json (in root) has changed and composer.lock file is new untracked 
 The require section now has "drupal/feed_block": "1.1.0",
 
-- @rh34438 is looking at: "Add all UTexas-provided add-ons to a site via Composer commands on the command line"
+**@rh34438 is looking at: "Add all UTexas-provided add-ons to a site via Composer commands on the command line"**
+
+After running the following commands I can verify, the add-ons have been added:
+* composer create-project utexas/utdk-project --stability=dev --remove-vcs && cd utdk-project
+* composer require utexas/utdk_localdev
+* fin init && fin init-site --wcs
+* composer require utexas/utprof:dev-develop
+* composer require utexas/utevent:dev-develop
+* composer require utexas/utnews:dev-develop

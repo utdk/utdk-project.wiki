@@ -44,3 +44,5 @@ After running the following commands I can verify, the add-ons have been added:
 * composer require utexas/utprof:dev-develop
 * composer require utexas/utevent:dev-develop
 * composer require utexas/utnews:dev-develop
+
+The add-ons are in the `/web/modules/contrib/` directory and are "gitignored"

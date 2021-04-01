@@ -48,3 +48,31 @@ After running the following commands I can verify, the add-ons have been added:
 The add-ons are in the `/web/modules/contrib/` directory and are "gitignored"
 
 **@rh34438 is looking at: Add custom code (theme, module, library) and version it in the codebase without changing the default gitignore**
+
+`composer create-project utexas/utdk-project --stability=dev --remove-vcs && cd utdk-project`
+
+For custom module:
+Added folders under web/ (modules/testsite/testmodule)
+Added a file under /testmodule named test-module-file.txt
+On testmodule I ran `git init`
+`git status`
+`git add .`
+`git commit -m “Add test-module-file.txt`
+
+For custom theme:
+Added folders under web/ (themes/testsite/testtheme)
+Added a file under /testtheme named test-theme-file.txt
+On testheme I ran `git init`
+`git status`
+`git add .`
+`git commit -m “Add test-theme-file.txt`
+
+For custom library:
+Added folders under web/ (libraries/testsite/testlibrary)
+Added a file under testlibrary named test-library-file.txt
+On testlibrary I ran `git init`
+`git status`
+`git add .`
+`git commit -m “Add test-library-file.txt`
+
+No changes to .gitignore

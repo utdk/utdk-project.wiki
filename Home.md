@@ -36,5 +36,4 @@ Now web has new directories: core, modules w/contrib (were feed_block is), profi
 git status shows composer.json (in root) has changed and composer.lock file is new untracked 
 The require section now has "drupal/feed_block": "1.1.0",
 
-- @lar3597 is looking at: "Integrate Enterprise Login via UTexas provided tools"
 - @rh34438 is looking at: "Add all UTexas-provided add-ons to a site via Composer commands on the command line"

@@ -46,3 +46,5 @@ After running the following commands I can verify, the add-ons have been added:
 * composer require utexas/utnews:dev-develop
 
 The add-ons are in the `/web/modules/contrib/` directory and are "gitignored"
+
+**@rh34438 is looking at: Add custom code (theme, module, library) and version it in the codebase without changing the default gitignore**

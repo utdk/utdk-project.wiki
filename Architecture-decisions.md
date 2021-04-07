@@ -12,5 +12,5 @@
 1. We add `settings.php` as part of the repository directly, rather than scaffolded with appended includes, so that Pantheon sites can receive updates to settings.php by 1-click updates. We need to loudly document for developers who are building generic sites that the pattern we are recommending is NOT to touch `settings.php` and rather to put all site-specific configuration in `settings.site.php`.
 1. We follow the `drupal-composer/drupal-project` model of installer paths `modules/contrib`, `themes/contrib`. @JACARD has noted that Pantheon's choice for `modules/composer` was to ease the migration of sites from non Integrated Composer codebases, which doesn't necessarily apply to us.
 1. We follow Pantheon's approach to set `composer-exit-on-patch-failure": true` so that SaaS-based site updates **will** fail if a patch we provide does not apply
-1. Further research & discussion is needed on whether we want to use the drupal/core scaffold version of [.editorconfig](https://github.com/drupal/core/blob/8.9.x/assets/scaffold/files/editorconfig)
+1. We make the `.editorconfig` file available as an initial scaffolding file that may be changed or removed by individual sites without consequence.
 1. Further research & discussion is needed on whether we want to externally-scaffold `.gitattributes` so that non-Pantheon-upstream sites can inherit changes we make

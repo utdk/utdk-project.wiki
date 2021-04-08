@@ -11,5 +11,5 @@ The pages contained in this wiki summarize the design and intended use for this 
 - [Starting .gitignore directives](wiki/Starting-.gitignore-directives)
 - [The settings.php approach](wiki/The-settings.php-approach)
 - [Upstream configuration](wiki/Upstream-configuration)
-- [Pantheon upstream notes](#pantheon-upstream-notes)
+- [Pantheon upstream notes](wiki/Pantheon-Upstream-notes)
 

@@ -17,7 +17,7 @@ Developers may add contributed modules/themes/projects, change the Composer comm
   * ["allowed-packages"](#allowed-packages)
   * ["web-root": "./web"](#web-root-web)
 - ["file-mapping"](#file-mapping)
-- [composer/installers "installer-paths"](#composer-installers-installer-paths)
+- [composer/installers "installer-paths"](#composerinstallers-installer-paths)
 - ["optimize-autoloader": true,](#optimize-autoloader-true)
 - ["preferred-install": "dist"](#preferred-install-dist)
 - [Platform "php": "7.4"](#platform-php-74)

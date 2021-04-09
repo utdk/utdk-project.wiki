@@ -23,13 +23,21 @@ This page provides step-by-step templates for common actions, such as creating a
 ## Developer building a site on Pantheon 
 
 ### Create a new site on Pantheon
-1. Sign in to pantheonsite.io
+1. Sign in at https://pantheon.io
 1. Click "Create a new site"
 1. Choose the "University of Texas at Austin" organization
 1. Choose the "UT Drupal Kit 3" starting point
 1. Once the site provisioning is complete, you may install the site by navigating to the site URL and installing via the UI.
 
 ### Add all UTexas-provided add-ons to a site via Composer commands on the command line
+
+From the project root, run:
+```
+composer require utexas/utprof
+composer require utexas/utprof
+composer require utexas/utprof
+composer require utexas/utprof
+composer require utexas/utprof
 
 ### Integrate Enterprise Login via UTexas provided tools
 

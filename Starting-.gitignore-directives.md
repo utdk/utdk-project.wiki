@@ -4,6 +4,10 @@ It is designed so that, excepting rare circumstances, **you should never need to
 
 It is also designed around specific ways of scaffolding a Drupal site, based on best practices established in the Drupal community. This page summarizes aspects of that design, so that developers know if and when they might need to modify the `.gitignore`.
 
+### Topics
+- [The site root uses the `/web/` directory](#the-site-root-uses-the-web-directory)
+- [Both `/contrib/` and `/custom/` directories are ignored](#both-contrib-and-custom-directories-are-ignored)
+
 ### The site root uses the `/web/` directory
 This approach is currently the most common practice for Drupal sites (https://pantheon.io/docs/nested-docroot, https://github.com/symfony/symfony-standard, and https://github.com/drupal-composer/drupal-project/blob/9.x/composer.json).
 

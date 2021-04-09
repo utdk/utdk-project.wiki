@@ -14,11 +14,6 @@ This page provides step-by-step templates for common actions, such as creating a
   * [Locally scaffold and install a fully functional codebase](#locally-scaffold-and-install-a-fully-functional-codebase)
   * [Remove all Pantheon components from template and not have them reappear](#remove-all-pantheon-components-from-template-and-not-have-them-reappear)
   * [Change PHP version requirement](#change-php-version-requirement)
-- [WCMS Steward](#wcms-steward)
-  * [Migrate an existing UTDK3 site to Integrated Composer](#migrate-an-existing-utdk3-site-to-integrated-composer)
-  * [Make a change to pantheon.upstream.yml and settings.php and have it available to all Pantheon sites](#make-a-change-to-pantheonupstreamyml-and-settingsphp-and-have-it-available-to-all-pantheon-sites)
-  * [Add arbitrary scaffolding files that are not currently defined in the root-level composer.json file](#add-arbitrary-scaffolding-files-that-are-not-currently-defined-in-the-root-level-composerjson-file)
-  * [Apply patches to Composer-based assets via composer-patches](#apply-patches-to-composer-based-assets-via-composer-patches)
 
 ## Developer building a site on Pantheon 
 
@@ -123,10 +118,3 @@ composer update
 ```
 
 ### Change PHP version requirement
-
-## WCMS Steward
-
-### Migrate an existing UTDK3 site to Integrated Composer
-### Make a change to pantheon.upstream.yml and settings.php and have it available to all Pantheon sites
-### Add arbitrary scaffolding files that are not currently defined in the root-level composer.json file
-### Apply patches to Composer-based assets via composer-patches

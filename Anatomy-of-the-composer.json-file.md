@@ -1,6 +1,6 @@
 This page describes each configuration component found in the root `composer.json` file. The `composer.json` file functions as a starting point for sites but will be customized, as needed, by sites. 
 
-Developers may add contributed modules, themes, & projects, change the Composer command behavior, and add site-specific metadata. ITS has designed this starting point to avoid the need to make direct changes related to the UT Drupal Kit (see the "Upstream Configuration" page).
+Developers may add contributed modules, themes, & projects, change the Composer command behavior, and add site-specific metadata. ITS has designed this starting point to avoid the need to make direct changes related to the UT Drupal Kit (see [Upstream Configuration](https://github.austin.utexas.edu/eis1-wcs/utdk-project/wiki/Upstream-configuration)).
 
 ### Contents
 

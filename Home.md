@@ -13,3 +13,7 @@ The pages contained in this wiki summarize the design and intended use for this 
 - [Upstream configuration](wiki/Upstream-configuration)
 - [Pantheon upstream notes](wiki/Pantheon-Upstream-notes)
 
+
+The following visualization demonstrates how a typical Drupal Kit site will define top-level dependencies in the root `composer.json`, resulting in a nested tree of those dependencies’ dependencies. Click visualization for more detail.
+
+![Visualization of Composer dependencies](https://drupalkit-test.its.utexas.edu/docs/dependencies)

@@ -4,7 +4,7 @@ This page provides step-by-step templates for common actions, such as creating a
 - [Developer building a site on Pantheon](#developer-building-a-site-on-pantheon)
   * [Add all UTexas-provided add-ons to a site via Composer commands on the command line](#add-all-utexas-provided-add-ons-to-a-site-via-composer-commands-on-the-command-line)
   * [Integrate Enterprise Login via UTexas provided tools](#integrate-enterprise-login-via-utexas-provided-tools)
-  * [Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands](#add-non-utexas-dependencies--such-as-a-drupal-contributed-module--via-composer-commands)
+  * [Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands](#add-non-utexas-dependencies-such-as-a-drupal-contributed-module-via-composer-commands)
   * [Apply a UT Drupal Kit upstream update via the Pantheon Dashboard](#apply-a-ut-drupal-kit-upstream-update-via-the-pantheon-dashboard)
   * [Apply an update to a root-level dependency I added, via the Pantheon dashboard, separate from updating the UT Drupal Kit, even with a pending Kit update](#apply-an-update-to-a-root-level-dependency-i-added--via-the-pantheon-dashboard--separate-from-updating-the-ut-drupal-kit--even-with-a-pending-kit-update)
   * [Modify root-level Composer configuration settings](#modify-root-level-composer-configuration-settings)

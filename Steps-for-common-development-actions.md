@@ -42,16 +42,27 @@ composer update
 
 ### Integrate Enterprise Login via UTexas provided tools
 
-1. `composer require utexas/pantheon_saml_integration "^1.0"`
-1. Put SAML assets in filesystem in specified place (ITS only; see https://wikis.utexas.edu/display/WCMS/Setting+Up+SAML+on+a+Drupal+9+Site )
+1. `composer require utexas/pantheon_saml_integration`
+1. Request integration from ITS (see https://drupalkit.its.utexas.edu/docs/getting_started/pantheon_setup.html#integrating-enterprise-authentication).
 1. `drush en utexas_saml_auth_helper`
 1. Go to `admin/config/people/simplesamlphp_auth`, check the `Activate authentication via SimpleSAMLphp` checkbox and save the change.
 
 ### Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands
 
+```
+composer require drupal/views_data_export
+```
+
 ### Apply a UT Drupal Kit upstream update via the Pantheon Dashboard
 
+1. Sign in at https://pantheon.io
+1. Go to your site dashboard's `DEV` tab.
+1. Click "Apply updates"
+
+**Note: currently, this will apply upstream code updates as well as any available updates to other packages defined in the root `composer.json`. 
+
 ### Apply an update to a root-level dependency I added, via the Pantheon dashboard, separate from updating the UT Drupal Kit, even with a pending Kit update
+This is currently not possible via the Dashboard, as confirmed by Pantheon. To accomplish this, you must currently use Composer locally and push your own `composer.lock` file up if you want to upgrade just some components.
 
 ### Modify root-level Composer configuration settings
 Example 1: Add a repository endpoint
@@ -67,7 +78,9 @@ composer config optimize-autoloader false
 ```
 
 
-### Add custom code (theme, module, library) and version it in the codebase without changing the default gitignore
+### Add custom code (theme, module, library) and version it in the codebase without changing the default .gitignore
+
+
 
 ### Add Composer components of type "drupal-custom-module" and "drupal-custom-theme"
 (We made the decision to install our ITS-provided modules, themes, and profiles as "custom" code. Therefore, steps to verify this are...)

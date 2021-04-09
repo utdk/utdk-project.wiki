@@ -7,6 +7,7 @@ It is also designed around specific ways of scaffolding a Drupal site, based on 
 ### Topics
 - [The site root uses the `/web/` directory](#the-site-root-uses-the-web-directory)
 - [Both `/contrib/` and `/custom/` directories are ignored](#both-contrib-and-custom-directories-are-ignored)
+- [Scaffolded files are ignored](https://github.austin.utexas.edu/eis1-wcs/utdk-project/wiki/Starting-.gitignore-directives#scaffolded-files-are-ignored)
 
 ### The site root uses the `/web/` directory
 This approach is currently the most common practice for Drupal sites (https://pantheon.io/docs/nested-docroot, https://github.com/symfony/symfony-standard, and https://github.com/drupal-composer/drupal-project/blob/9.x/composer.json).
@@ -14,7 +15,7 @@ This approach is currently the most common practice for Drupal sites (https://pa
 This behavior is determined by two directives in your `composer.json` file, the [scaffolding setting](wiki/Anatomy-of-the-composer.json-file#web-root-web) and the [installer paths settings](wiki/Anatomy-of-the-composer.json-file#composerinstallers-installer-paths). The `.gitignore` directives must therefore reflect this, which is why most paths in the file start with `/web/`.
 
 ### Both `/contrib/` and `/custom/` directories are ignored
-The default .gitignore includes this series of directives:
+The default `.gitignore` includes this series of directives:
 
 ```
 /web/modules/contrib/
@@ -35,7 +36,7 @@ Code that is installed to any of these directories will be ignored by version co
 
 In other words, the `/custom/` directories are also reserved for packages that should not be directly versioned in an individual site's codebase.
 
-Custom code that is specific to an individual site should follow the convention of being placed in a directory labelled after a site identifier. For example, a website on faculty seminars could use the site identifier `faculty_seminars`, and would place custom modules, themes, or profiles in the following, which would not be `.gitignore`d:
+Custom code that is specific to an individual site should follow the convention of being placed in a directory labelled after a site identifier. For example, a website on faculty seminars could use the site identifier `faculty_seminars`, and would place custom modules, themes, or profiles in the following, which would not be ignored:
 
 ```
 /web/modules/faculty_seminars/
@@ -44,7 +45,7 @@ Custom code that is specific to an individual site should follow the convention 
 ```
 
 ## Scaffolded files are ignored
-This project setup uses Drupal's [core-composer-scaffold](https://github.com/drupal/core-composer-scaffold) plugin as a way to retrieve individual files, such as the site `index.php` file, which should not be customized by sites. As such, they also should not be under version control on individual sites. The UT Drupal Kit kernel scaffolds a series of favicons, which are `.gitignore`d:
+This project setup uses Drupal's [core-composer-scaffold](https://github.com/drupal/core-composer-scaffold) plugin as a way to retrieve individual files, such as the site `index.php` file, which should not be customized by sites. As such, they also should not be under version control on individual sites. The UT Drupal Kit kernel scaffolds a series of favicons, which are ignored:
 
 ```
 /web/android-chrome-192x192.png

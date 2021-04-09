@@ -5,7 +5,7 @@ Developers may add contributed modules/themes/projects, change the Composer comm
 ### Contents
 
 - ["name": "utexas/utdk-project"](#name-utexasutdk-project)
-- ["version": ""](#version--)
+- ["version": ""](#version)
 - ["type": "project"](#type-project)
 - ["license": ["GPL-2.0-or-later"]](#license-gpl-20-or-later)
 - ["repositories"](#repositories)

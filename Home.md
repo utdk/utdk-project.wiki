@@ -7,9 +7,9 @@ The pages contained in this wiki summarize the design and intended use for this 
 ## Topics
 - [Architecture decisions](wiki/Architecture-decisions)
 - [Steps for common development actions](wiki/Steps-for-common-development-actions)
-- [Anatomy of the root composer.json](wiki/Root-composer.json)
-- [Starting .gitignore directives](wiki/Starting-.gitignore-directives)
-- [The settings.php approach](wiki/The-settings.php-approach)
+- [Anatomy of the root `composer.json`](wiki/Root-composer.json)
+- [Starting `.gitignore` directives](wiki/Starting-.gitignore-directives)
+- [The `settings.php` approach](wiki/The-settings.php-approach)
 - [Upstream configuration](wiki/Upstream-configuration)
 - [Pantheon upstream notes](wiki/Pantheon-Upstream-notes)
 

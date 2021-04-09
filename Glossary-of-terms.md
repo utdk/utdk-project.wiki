@@ -19,7 +19,7 @@ This method is:
         - The permission to write scaffolding files can be delegated to individual dependencies, which can also delegate scaffolding permission to individual dependencies, ad nauseum (see [Defining Project Locations](https://github.com/drupal/core-composer-scaffold#defining-project-locations))
 
 
-## Dynamic Pantheon-upstream-based scaffolding (PBS)
+## Dynamic Pantheon-upstream-based scaffolding
 Files are provided in an "upstream repository" already in place in the manner of a starter template.
 
 - Source: Pantheon upstream repository

@@ -1,4 +1,4 @@
-## Dynamic Composer-based scaffolding
+## Composer-based scaffolding
 Files are provided by a scaffolding-enabled package (**Package doing scaffolding**) to another package (**Package being scaffolded**) which holds the scaffolding package as a dependency (or is itself the scaffolding package).
 - Source: Package doing scaffolding
 - Destination: Package being scaffolded (Site specific repository)
@@ -18,8 +18,7 @@ This method is:
     - **Package being scaffolded**/**Package doing scaffolding**:
         - The permission to write scaffolding files can be delegated to individual dependencies, which can also delegate scaffolding permission to individual dependencies, ad nauseum (see [Defining Project Locations](https://github.com/drupal/core-composer-scaffold#defining-project-locations))
 
-
-## Dynamic Pantheon-upstream-based scaffolding
+## Upstream-based scaffolding
 Files are provided in an "upstream repository" already in place in the manner of a starter template.
 
 - Source: Pantheon upstream repository

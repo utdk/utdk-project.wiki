@@ -39,9 +39,12 @@ Defining this repository as a project makes it available for use with the `compo
 The GPL-2.0-or-later license is used to be compliant with Drupal Association licensing. See https://www.drupal.org/about/licensing
 
 ### "repositories"
-1. The `repositories` key includes a reference to https://packages.drupal.org/8, which is Drupal's Packagist endpoint for core and contributed projects. See https://www.drupal.org/docs/develop/using-composer/using-packagesdrupalorg
-1. The `repositories` key includes a reference to `upstream-configuration` as a [local repository](https://getcomposer.org/doc/05-repositories.md#path). Its contents are located in this repository, in the `upstream-configuration` directory. That `composer.json` contains the main references to the UT Drupal Kit kernel. See more below.
-1. Individual sites are allowed to add more repository references, if needed.
+The `repositories` key includes:
+-  https://packages.drupal.org/8, which is Drupal's Packagist endpoint for core and contributed projects. See https://www.drupal.org/docs/develop/using-composer/using-packagesdrupalorg
+- https://asset-packagist.org, which allows installation of Bower and NPM packages as native Composer packages.
+- `upstream-configuration`, which is a [local repository](https://getcomposer.org/doc/05-repositories.md#path). Its contents are located in this repository, in the `upstream-configuration` directory. That `composer.json` contains the main references to the UT Drupal Kit kernel. 
+
+Individual sites are allowed to add more repository references, if needed.
 
 ### "require"
 The initial `composer.json` for a site contains a single Composer requirement, "utexas/upstream-configuration": "*". This is a local repository that contains the main references to the UT Drupal Kit kernel. See more below. The asterisk means that any available version or branch is allowed; it does throw a warning when running `composer validate`, but follows the [pattern provided by Pantheon](https://github.com/pantheon-systems/drupal-project/blob/default/composer.json).

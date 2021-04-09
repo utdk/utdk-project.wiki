@@ -67,7 +67,6 @@ We include the following allowed packages:
 
 - `"pantheon-systems/drupal-integrations"` -- adds Pantheon bits, like the `settings.pantheon.php` file
 - `utexas/utdk_profile"` -- adds favicons, as well as a `settings.php` file, if none exists
-- `utexas/upstream-configuration` -- does not currently add files on its own, but is included here so that it can delegate scaffolding permission to other packages in the future.
 
 #### "web-root": "./web"
 This is a Drupal Scaffold-specific metadata key that can be referenced in the file mapping (below). See more at https://github.com/drupal/core-composer-scaffold#defining-project-locations

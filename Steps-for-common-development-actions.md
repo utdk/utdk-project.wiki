@@ -33,11 +33,12 @@ This page provides step-by-step templates for common actions, such as creating a
 
 From the project root, run:
 ```
-composer require utexas/utprof
-composer require utexas/utprof
-composer require utexas/utprof
-composer require utexas/utprof
-composer require utexas/utprof
+composer require utexas/utprof --no-update
+composer require utexas/utnews --no-update
+composer require utexas/utevent --no-update
+composer require utexas/pantheon_saml_integration --no-update
+composer update
+```
 
 ### Integrate Enterprise Login via UTexas provided tools
 

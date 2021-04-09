@@ -35,7 +35,7 @@ Code that is installed to any of these directories will be ignored by version co
 
 In other words, the `/custom/` directories are also reserved for packages that should not be directly versioned in an individual site's codebase.
 
-Custom code that is specific to an individual site should follow the convention of being placed in a directory labelled after a site identifier. For example, a website on faculty seminars could use the site identifier `faculty_seminars`, and would place custom modules, themes, or profiles in the following, which would not be `.gitignored`:
+Custom code that is specific to an individual site should follow the convention of being placed in a directory labelled after a site identifier. For example, a website on faculty seminars could use the site identifier `faculty_seminars`, and would place custom modules, themes, or profiles in the following, which would not be `.gitignore`d:
 
 ```
 /web/modules/faculty_seminars/
@@ -43,3 +43,20 @@ Custom code that is specific to an individual site should follow the convention 
 /web/profiles/faculty_seminars/
 ```
 
+## Scaffolded files are ignored
+This project setup uses Drupal's [core-composer-scaffold](https://github.com/drupal/core-composer-scaffold) plugin as a way to retrieve individual files, such as the site `index.php` file, which should not be customized by sites. As such, they also should not be under version control on individual sites. The UT Drupal Kit kernel scaffolds a series of favicons, which are `.gitignore`d:
+
+```
+/web/android-chrome-192x192.png
+/web/android-chrome-512x512.png
+/web/apple-touch-icon.png
+/web/browserconfig.xml
+/web/favicon-32x32.png
+/web/favicon-48x48.png
+/web/favicon.ico
+/web/mstile-150x150.png
+/web/safari-pinned-tab.svg
+/web/site.webmanifest
+```
+
+Developers who want to override the default favicons may remove these ignores, replace the files, and commit those replacements to their individual codebase. They will not be overwritten by the upstream subsequently. 

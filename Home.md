@@ -1,4 +1,4 @@
-This repository serves a dual purpose as the upstream for [UT Drupal Kit](https://drupalkit.its.utexas.edu/docs/) sites hosted on Pantheon as well as the starting point for generic UT Drupal Kit sites hosted elsewhere. Sites on Pantheon can use its dashboard to create a site, and changes to this repository will automatically be available as upstream updates.
+This repository serves a dual purpose as the upstream for [UT Drupal Kit](https://drupalkit.its.utexas.edu/docs/) sites hosted on Pantheon as well as the starting point for generic UT Drupal Kit sites hosted elsewhere.
 
 Full documentation of the UT Drupal Kit itself is at https://drupalkit.its.utexas.edu/docs/
 

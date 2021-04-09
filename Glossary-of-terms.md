@@ -1,3 +1,6 @@
+- [Composer-based scaffolding](#composer-based-scaffolding)
+- [Upstream-based scaffolding](#upstream-based-scaffolding)
+
 ## Composer-based scaffolding
 Files are provided by a scaffolding-enabled package (**Package doing scaffolding**) to another package (**Package being scaffolded**) which holds the scaffolding package as a dependency (or is itself the scaffolding package).
 - Source: Package doing scaffolding

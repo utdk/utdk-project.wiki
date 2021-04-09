@@ -1,4 +1,4 @@
-This document includes steps for testing based on scenarios identified in https://docs.google.com/spreadsheets/d/1Bz3I8ruuuq2uaMciUClSJyVJ2wQfX3KuDBmCDUys7Vg/edit#gid=0
+This page provides step-by-step templates for common actions, such as creating an initial site, adding custom or contributed code, and modifying the starting point.
 
 ### Contents
 - [Developer building a site on Pantheon](#developer-building-a-site-on-pantheon)

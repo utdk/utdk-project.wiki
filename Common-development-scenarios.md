@@ -67,9 +67,9 @@ composer require drupal/restui:1.20.0
 **Note: currently, this will apply upstream code updates as well as any available updates to other packages defined in the root `composer.json`.** 
 
 ### Update a root-level dependency without updating the Drupal Kit
-**Note:** if you use Pantheon, the 1-click "Apply updates" button will simultaneously retrieve updates defined in your root `composer.json` as well as any updates to the Drupal Kit upstream. It is currently not possible via the Pantheon site dashboard to separately update site dependencies or the upstream code.
+**Note:** if you use Pantheon, the 1-click "Apply updates" button will simultaneously retrieve updates defined in your root `composer.json` as well as any updates to the Drupal Kit upstream. It is currently not possible via the Pantheon dashboard to only update site dependencies or upstream code.
 
-Assume you have added the REST UI module to your code, using a ["next significant release" operator](https://getcomposer.org/doc/articles/versions.md#next-significant-release-operators), such as `^1`, and that syntax initially installed version `1.20.0`. Let's say version `1.21.0` is released, and shortly thereafter `1.22.0`. You now want to update to the latest release, but do not want to apply UT Drupal Kit updates or any other dependency updates. You can run the following command:
+Assume you have added the REST UI module to your code using a ["next significant release" operator](https://getcomposer.org/doc/articles/versions.md#next-significant-release-operators) such as `^1`. Assume that syntax initially installed version `1.20.0`. Now, say version `1.21.0` is released, and shortly thereafter `1.22.0`. You want to update to the latest release, but do not want to apply UT Drupal Kit updates or any other dependency updates. You can run the following command:
 
 ```
 composer update drupal/restui

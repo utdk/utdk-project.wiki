@@ -1,5 +1,6 @@
-This project template uses a local directory, `upstream-configuration/`, to house elements that assemble the UT Drupal Kit kernel and scaffolding. This directory behaves like a Composer package, including its own `composer.json`. For more on the general principle behind this, see https://getcomposer.org/doc/05-repositories.md#path. 
+This project template uses a local directory, `upstream-configuration/`, to house elements that assemble the UT Drupal Kit kernel and scaffolding. This directory behaves like a Composer package, including its own `composer.json`. For more on the technique, see https://getcomposer.org/doc/05-repositories.md#path. 
 
+## Purpose of the upstream
 Separating the elements that make up the UT Drupal Kit kernel into a sub-package with its own `composer.json` has the advantage of keeping configuration out of the root level `composer.json`, which is controlled by an individual site. The contents of the `upstream-configuration/` directory should not be directly modified unless ITS provides specific update instructions in our [release notes](https://drupalkit.its.utexas.edu/docs/releases/index.html).
 
 Instead, if sites do need to modify/override the directives in `upstream-configuration`, they should do so with configuration in their root level `composer.json` (examples given in [Modify root-level Composer configuration](wiki/Steps-for-common-development-actions#modify-root-level-composer-configuration-settings)).

@@ -28,11 +28,10 @@ This page provides step-by-step templates for common actions, such as creating a
 
 From the project root, run:
 ```
-composer require utexas/utprof --no-update
-composer require utexas/utnews --no-update
-composer require utexas/utevent --no-update
-composer require utexas/pantheon_saml_integration --no-update
-composer update
+composer require utexas/utprof
+composer require utexas/utnews
+composer require utexas/utevent
+composer require utexas/pantheon_saml_integration
 ```
 
 ### Integrate Enterprise Login via UTexas provided tools
@@ -40,13 +39,24 @@ composer update
 1. `composer require utexas/pantheon_saml_integration`
 1. Request integration from ITS (see https://drupalkit.its.utexas.edu/docs/getting_started/pantheon_setup.html#integrating-enterprise-authentication).
 1. `drush en utexas_saml_auth_helper`
-1. Go to `admin/config/people/simplesamlphp_auth`, check the `Activate authentication via SimpleSAMLphp` checkbox and save the change.
+1. Go to `admin/config/people/simplesamlphp_auth`, check the `Activate authentication via SimpleSAMLphp` checkbox and save.
 
 ### Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands
+
+Composer supports different methodologies for managing updates to dependencies. For some dependencies, developers may want to update to the next significant version whenever they run the `composer update` command. For others, developers may want to set an exact version number and only update the version by explicitly changing the version requirement number. A full discussion of version requirement strategies can be found at https://getcomposer.org/doc/articles/versions.md#writing-version-constraints
+
+Taking "Rest UI" as an example, assume the most recent stable release of the module is `1.20.0`. Running the following command will direct Composer to add the module with a [next significant release operator](https://getcomposer.org/doc/articles/versions.md#next-significant-release-operators), `^1`.
 
 ```
 composer require drupal/views_data_export
 ```
+
+In contrast, if developers want to specify the [exact version constraint](https://getcomposer.org/doc/articles/versions.md#exact-version-constraint) `1.20.0`, the command would be:
+
+```
+composer require drupal/views_data_export:1.20.0
+```
+
 
 ### Apply a UT Drupal Kit upstream update via the Pantheon Dashboard
 

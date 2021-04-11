@@ -3,10 +3,10 @@ This page provides step-by-step templates for common actions, such as creating a
 ### Contents
 - [Developer building a site on Pantheon](#developer-building-a-site-on-pantheon)
   * [Add all UTexas-provided add-ons to a site via Composer commands on the command line](#add-all-utexas-provided-add-ons-to-a-site-via-composer-commands-on-the-command-line)
-  * [Integrate Enterprise Login via UTexas provided tools](#integrate-enterprise-login-via-utexas-provided-tools)
-  * [Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands](#add-non-utexas-dependencies-such-as-a-drupal-contributed-module-via-composer-commands)
+  * [Integrate Enterprise Login](#integrate-enterprise-login)
+  * [Add contributed modules/themes](#add-contributed-modulesthemes)
   * [Apply a UT Drupal Kit upstream update via the Pantheon Dashboard](#apply-a-ut-drupal-kit-upstream-update-via-the-pantheon-dashboard)
-  * [Apply an update to a root-level dependency I added, via the Pantheon dashboard, separate from updating the UT Drupal Kit, even with a pending Kit update](#apply-an-update-to-a-root-level-dependency-i-added--via-the-pantheon-dashboard--separate-from-updating-the-ut-drupal-kit--even-with-a-pending-kit-update)
+  * [Apply an update to a root-level dependency without updating the Drupal Kit](#apply-an-update-to-a-root-level-dependency-without-updating-the-drupal-kit)
   * [Modify root-level Composer configuration settings](#modify-root-level-composer-configuration-settings)
   * [Add custom code (theme, module, library) and version it in the codebase without changing the default gitignore](#add-custom-code--theme--module--library--and-version-it-in-the-codebase-without-changing-the-default-gitignore)
   * [Add Composer components of type "drupal-custom-module" and "drupal-custom-theme"](#add-composer-components-of-type-drupal-custom-module-and-drupal-custom-theme)
@@ -34,14 +34,14 @@ composer require utexas/utevent
 composer require utexas/pantheon_saml_integration
 ```
 
-### Integrate Enterprise Login via UTexas provided tools
+### Integrate Enterprise Login
 
 1. `composer require utexas/pantheon_saml_integration`
 1. Request integration from ITS (see https://drupalkit.its.utexas.edu/docs/getting_started/pantheon_setup.html#integrating-enterprise-authentication).
 1. `drush en utexas_saml_auth_helper`
 1. Go to `admin/config/people/simplesamlphp_auth`, check the `Activate authentication via SimpleSAMLphp` checkbox and save.
 
-### Add non-UTexas dependencies (such as a Drupal contributed module) via Composer commands
+### Add contributed modules/themes via Composer
 
 Composer supports different methodologies for managing updates to dependencies. For some dependencies, developers may want to update to the next significant version whenever they run the `composer update` command. For others, developers may want to set an exact version number and only update the version by explicitly changing the version requirement number. A full discussion of version requirement strategies can be found at https://getcomposer.org/doc/articles/versions.md#writing-version-constraints
 

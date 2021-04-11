@@ -1,6 +1,7 @@
 - [Composer-based scaffolding](#composer-based-scaffolding)
-- [exact version constraint](#exact-version-constraint)
-- [next significant release operator](#next-significant-release-operator)
+- [Exact version constraint](#exact-version-constraint)
+- [Next significant release operator](#next-significant-release-operator)
+- [Root package](#root-package)
 - [Upstream-based scaffolding](#upstream-based-scaffolding)
 
 ## Composer-based scaffolding
@@ -32,6 +33,9 @@ In contrast, developers may use a [next significant release operator](#next-sign
 Composer syntax to specify a range of applicable updates that can be applied. See https://getcomposer.org/doc/articles/versions.md#next-significant-release-operators
 
 Using a next significant release operator strategy bypasses setting an [exact version constraint](#exact-version-constraint), which will tell Composer to install 'this version and version only'.
+
+## Root package
+The main `composer.json` that defines your project requirements. See https://getcomposer.org/doc/04-schema.md#root-package
 
 ## Upstream-based scaffolding
 Files are provided in an "upstream repository" already in place in the manner of a starter template.

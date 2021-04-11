@@ -86,10 +86,10 @@ Example 1: Add a repository endpoint
 composer config repositories.asset-packagist composer https://asset-packagist.org
 ```
 
-Example 2: Override staring point configuration
+Example 2: Change the [PHP infrastructure version](https://getcomposer.org/doc/06-config.md#platform) to 7.3
 
 ```
-composer config optimize-autoloader false
+composer config platform.php 7.3
 ```
 
 

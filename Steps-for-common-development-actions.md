@@ -48,15 +48,14 @@ Composer supports different methodologies for managing updates to dependencies. 
 Taking "Rest UI" as an example, assume the most recent stable release of the module is `1.20.0`. Running the following command will direct Composer to add the module with a [next significant release operator](https://getcomposer.org/doc/articles/versions.md#next-significant-release-operators), `^1`.
 
 ```
-composer require drupal/views_data_export
+composer require drupal/restui
 ```
 
 In contrast, if developers want to specify the [exact version constraint](https://getcomposer.org/doc/articles/versions.md#exact-version-constraint) `1.20.0`, the command would be:
 
 ```
-composer require drupal/views_data_export:1.20.0
+composer require drupal/restui:1.20.0
 ```
-
 
 ### Apply a UT Drupal Kit upstream update via the Pantheon Dashboard
 
@@ -64,10 +63,20 @@ composer require drupal/views_data_export:1.20.0
 1. Go to your site dashboard's `DEV` tab.
 1. Click "Apply updates"
 
-**Note: currently, this will apply upstream code updates as well as any available updates to other packages defined in the root `composer.json`. 
+**Note: currently, this will apply upstream code updates as well as any available updates to other packages defined in the root `composer.json`.** 
 
 ### Update a root-level dependency without updating the Drupal Kit
-This is currently not possible via the Dashboard, as confirmed by Pantheon. To accomplish this, you must currently use Composer locally and push your own `composer.lock` file up if you want to upgrade just some components.
+**Note:** if you use Pantheon, the 1-click "Apply updates" button will simultaneously retrieve updates defined in your root `composer.json` as well as any updates to the Drupal Kit upstream. It is currently not possible via the Pantheon site dashboard to separately update site dependencies or the upstream code.
+
+Assume you have added the REST UI module to your code, using a ["next significant release" operator](https://getcomposer.org/doc/articles/versions.md#next-significant-release-operators), such as `^1`, and that syntax initially installed version `1.20.0`. Let's say version `1.21.0` is released, and shortly thereafter `1.22.0`. You now want to update to the latest release, but do not want to apply UT Drupal Kit updates or any other dependency updates. You can run the following command:
+
+```
+composer update drupal/restui
+```
+
+This will update your codebase to version `1.22.0` of REST UI while not updating any other dependencies. (If you had run the nonspecific `composer update` command, all available updates would be applied.)
+
+Based on the [Kit's default .gitignore directives](https://github.austin.utexas.edu/eis1-wcs/utdk-project/wiki/Starting-.gitignore-directives), the only file under version control that would change would be the `composer.lock` file. Your deployment workflow might then consist of committing that changes to the `composer.lock` file and pushing it to your hosting environment, where your build process would install the updated version of REST UI.
 
 ### Modify root-level Composer configuration settings
 Example 1: Add a repository endpoint

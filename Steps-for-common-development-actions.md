@@ -2,6 +2,7 @@ This page provides step-by-step templates for common actions, such as creating a
 
 ### Contents
 - [Developer building a site on Pantheon](#developer-building-a-site-on-pantheon)
+  * [Create a new site on Pantheon](#create-a-new-site-on-pantheon)
   * [Add all UTexas-provided add-ons to a site via Composer commands on the command line](#add-all-utexas-provided-add-ons-to-a-site-via-composer-commands-on-the-command-line)
   * [Integrate Enterprise Login](#integrate-enterprise-login)
   * [Add contributed modules/themes](#add-contributed-modulesthemes)

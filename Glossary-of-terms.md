@@ -1,4 +1,6 @@
 - [Composer-based scaffolding](#composer-based-scaffolding)
+- [exact version constraint](#exact-version-constraint)
+- [next significant release operator](#next-significant-release-operator)
 - [Upstream-based scaffolding](#upstream-based-scaffolding)
 
 ## Composer-based scaffolding
@@ -20,6 +22,16 @@ This method is:
         - Files can be determined to be scaffolded once, not added to a `.gitignore` file and not overwritten by subsequent updates (see [Overwrite](https://github.com/drupal/core-composer-scaffold#overwrite))
     - **Package being scaffolded**/**Package doing scaffolding**:
         - The permission to write scaffolding files can be delegated to individual dependencies, which can also delegate scaffolding permission to individual dependencies, ad nauseum (see [Defining Project Locations](https://github.com/drupal/core-composer-scaffold#defining-project-locations))
+
+## Exact version constraint
+Composer syntax which will tell Composer to install 'this version and version only'. See https://getcomposer.org/doc/articles/versions.md#exact-version-constraint
+
+In contrast, developers may use a [next significant release operator](#next-significant-release-operator) to specify a range of applicable updates.
+
+## Next significant release operator
+Composer syntax to specify a range of applicable updates that can be applied. See https://getcomposer.org/doc/articles/versions.md#next-significant-release-operators
+
+Using a next significant release operator strategy bypasses setting an [exact version constraint](#exact-version-constraint), which will tell Composer to install 'this version and version only'.
 
 ## Upstream-based scaffolding
 Files are provided in an "upstream repository" already in place in the manner of a starter template.

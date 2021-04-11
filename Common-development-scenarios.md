@@ -3,7 +3,7 @@ This page provides step-by-step templates for common actions, such as creating a
 ### Contents
 - [Developer building a site on Pantheon](#developer-building-a-site-on-pantheon)
   * [Create a new site on Pantheon](#create-a-new-site-on-pantheon)
-  * [Add all UTexas-provided add-ons to a site via Composer commands on the command line](#add-all-utexas-provided-add-ons-to-a-site-via-composer-commands-on-the-command-line)
+  * [Add all UTexas-provided add-ons](#add-all-utexas-provided-add-ons)
   * [Integrate Enterprise Login](#integrate-enterprise-login)
   * [Add contributed modules/themes](#add-contributed-modulesthemes)
   * [Apply a UT Drupal Kit upstream update via the Pantheon Dashboard](#apply-a-ut-drupal-kit-upstream-update-via-the-pantheon-dashboard)
@@ -25,7 +25,7 @@ This page provides step-by-step templates for common actions, such as creating a
 1. Choose the "UT Drupal Kit 3" starting point
 1. Once the site provisioning is complete, you may install the site by navigating to the site URL and installing via the UI.
 
-### Add all UTexas-provided add-ons to a site via Composer commands on the command line
+### Add all UTexas-provided add-ons
 
 From the project root, run:
 ```

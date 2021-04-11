@@ -6,7 +6,7 @@ This page provides step-by-step templates for common actions, such as creating a
   * [Integrate Enterprise Login](#integrate-enterprise-login)
   * [Add contributed modules/themes](#add-contributed-modulesthemes)
   * [Apply a UT Drupal Kit upstream update via the Pantheon Dashboard](#apply-a-ut-drupal-kit-upstream-update-via-the-pantheon-dashboard)
-  * [Apply an update to a root-level dependency without updating the Drupal Kit](#apply-an-update-to-a-root-level-dependency-without-updating-the-drupal-kit)
+  * [Apply an update to a root-level dependency without updating the Drupal Kit](#update-a-root-level-dependency-without-updating-the-drupal-kit)
   * [Modify root-level Composer configuration settings](#modify-root-level-composer-configuration-settings)
   * [Add custom code (theme, module, library) and version it in the codebase without changing the default gitignore](#add-custom-code--theme--module--library--and-version-it-in-the-codebase-without-changing-the-default-gitignore)
   * [Add Composer components of type "drupal-custom-module" and "drupal-custom-theme"](#add-composer-components-of-type-drupal-custom-module-and-drupal-custom-theme)
@@ -66,7 +66,7 @@ composer require drupal/views_data_export:1.20.0
 
 **Note: currently, this will apply upstream code updates as well as any available updates to other packages defined in the root `composer.json`. 
 
-### Apply an update to a root-level dependency I added, via the Pantheon dashboard, separate from updating the UT Drupal Kit, even with a pending Kit update
+### Update a root-level dependency without updating the Drupal Kit
 This is currently not possible via the Dashboard, as confirmed by Pantheon. To accomplish this, you must currently use Composer locally and push your own `composer.lock` file up if you want to upgrade just some components.
 
 ### Modify root-level Composer configuration settings

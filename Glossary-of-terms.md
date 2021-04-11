@@ -1,9 +1,16 @@
+- [Add-ons](#add-ons)
 - [Composer-based scaffolding](#composer-based-scaffolding)
 - [Exact version constraint](#exact-version-constraint)
 - [Kernel of the UT Drupal Kit](#kernel-of-the-ut-drupal-kit)
 - [Next significant release operator](#next-significant-release-operator)
 - [Root package](#root-package)
 - [Upstream-based scaffolding](#upstream-based-scaffolding)
+
+
+## Add-ons
+UT Drupal Kit add-ons are extra features designed for specific use cases, such as profile pages for faculty or staff, news, and events. They are not included with the base distribution, but are separate packages that must be added to a site’s codebase by a developer.
+
+See https://drupalkit.its.utexas.edu/docs/addons/index.html
 
 ## Composer-based scaffolding
 Files are provided by a scaffolding-enabled package (**Package doing scaffolding**) to another package (**Package being scaffolded**) which holds the scaffolding package as a dependency (or is itself the scaffolding package).

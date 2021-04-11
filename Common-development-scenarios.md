@@ -8,8 +8,8 @@ This page provides step-by-step templates for common actions, such as creating a
   * [Add contributed modules/themes](#add-contributed-modulesthemes)
   * [Apply a UT Drupal Kit upstream update via the Pantheon Dashboard](#apply-a-ut-drupal-kit-upstream-update-via-the-pantheon-dashboard)
   * [Update to a root dependency without updating the Drupal Kit](#update-a-root-level-dependency-without-updating-the-drupal-kit)
-  * [Modify root-level Composer configuration settings](#modify-root-level-composer-configuration-settings)
-  * [Add custom code (theme, module, library) and version it in the codebase without changing the default gitignore](#add-custom-code--theme--module--library--and-version-it-in-the-codebase-without-changing-the-default-gitignore)
+  * [Modify root-level Composer configuration](#modify-root-level-composer-configuration)
+  * [Add custom code, and version it, without changing the gitignore](#add-custom-code--theme--module--library--and-version-it-in-the-codebase-without-changing-the-default-gitignore)
   * [Add Composer components of type "drupal-custom-module" and "drupal-custom-theme"](#add-composer-components-of-type-drupal-custom-module-and-drupal-custom-theme)
 - [Developer building a site on a Generic platform](#developer-building-a-site-on-a-generic-platform)
   * [Locally scaffold and install a fully functional codebase](#locally-scaffold-and-install-a-fully-functional-codebase)
@@ -79,7 +79,7 @@ This will update your codebase to version `1.22.0` of REST UI while not updating
 
 Based on the [Kit's default .gitignore directives](https://github.austin.utexas.edu/eis1-wcs/utdk-project/wiki/Starting-.gitignore-directives), the only file under version control that would change would be the `composer.lock` file. Your deployment workflow might then consist of committing that changes to the `composer.lock` file and pushing it to your hosting environment, where your build process would install the updated version of REST UI.
 
-### Modify root-level Composer configuration settings
+### Modify root-level Composer configuration
 Example 1: Add a repository endpoint
 
 ```

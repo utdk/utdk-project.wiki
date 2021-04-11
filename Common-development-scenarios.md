@@ -80,7 +80,7 @@ This will update your codebase to version `1.22.0` of REST UI while not updating
 Based on the [Kit's default .gitignore directives](https://github.austin.utexas.edu/eis1-wcs/utdk-project/wiki/Starting-.gitignore-directives), the only file under version control that would change would be the `composer.lock` file. Your deployment workflow might then consist of committing that changes to the `composer.lock` file and pushing it to your hosting environment, where your build process would install the updated version of REST UI.
 
 ### Modify root-level Composer configuration
-The configuration provided in this repository's `composer.json` file is a sane starting point that many developers should never need to modify. Modifications will change the behavior of the site, so developers should fully understand the directives (see 
+The configuration provided in this repository's `composer.json` file is a sane starting point that many developers should never need to modify. Modifications will change the behavior of the site, so developers should fully understand the directives (see [Anatomy of the `composer.json` file](https://github.austin.utexas.edu/eis1-wcs/utdk-project/wiki/Anatomy-of-the-composer.json-file).
 
 The following commands can be made using the [Composer CLI `config` command](https://getcomposer.org/doc/03-cli.md#config):
 

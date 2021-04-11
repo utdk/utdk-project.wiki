@@ -33,19 +33,19 @@ This method is:
         - The permission to write scaffolding files can be delegated to individual dependencies, which can also delegate scaffolding permission to individual dependencies, ad nauseum (see [Defining Project Locations](https://github.com/drupal/core-composer-scaffold#defining-project-locations))
 
 ## Exact version constraint
-Composer syntax which will tell Composer to install 'this version and version only'. See https://getcomposer.org/doc/articles/versions.md#exact-version-constraint
+This refers to syntax which tells Composer to install 'this version and version only'. See https://getcomposer.org/doc/articles/versions.md#exact-version-constraint
 
 In contrast, developers may use a [next significant release operator](#next-significant-release-operator) to specify a range of applicable updates.
 
 ## Kernel of the UT Drupal Kit
-The "kernel" or  "distribution kernel" -- refers to the components that provides the base installation of the UT Drupal Kit and which provides functionality intrinsic to it. This consists of a Drupal installation profile, as well as a collection of custom modules, a number of contributed module dependencies, and scaffolding files. 
+The "kernel" (or  "distribution kernel") refers to the components that provides the base installation of the UT Drupal Kit and which provides functionality intrinsic to it. This consists of a Drupal installation profile, as well as a collection of custom modules, a number of contributed module dependencies, and scaffolding files. 
 
 The kernel itself is bundled as a single Composer package, [`utdk_profile`](https://github.com/utdk/utdk_profile).
 
 In contrast, the starting theme, Forty Acres, and the [add-ons](#add-ons) are not part of the kernel.
 
 ## Next significant release operator
-Composer syntax to specify a range of applicable updates that can be applied. See https://getcomposer.org/doc/articles/versions.md#next-significant-release-operators
+This refers to Composer syntax used to specify a range of applicable updates that can be applied. See https://getcomposer.org/doc/articles/versions.md#next-significant-release-operators
 
 Using a next significant release operator strategy bypasses setting an [exact version constraint](#exact-version-constraint), which will tell Composer to install 'this version and version only'.
 

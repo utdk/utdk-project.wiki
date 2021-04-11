@@ -11,7 +11,7 @@ This page provides step-by-step templates for common actions, such as creating a
   * [Modify root-level Composer configuration](#modify-root-level-composer-configuration)
   * [Add custom code, and version it, without changing the gitignore](#add-custom-code--theme--module--library--and-version-it-in-the-codebase-without-changing-the-default-gitignore)
   * [Add Composer components of type "drupal-custom-module" and "drupal-custom-theme"](#add-composer-components-of-type-drupal-custom-module-and-drupal-custom-theme)
-- [Developer building a site on a Generic platform](#developer-building-a-site-on-a-generic-platform)
+- [Developer building a site on a generic platform](#developer-building-a-site-on-a-generic-platform)
   * [Locally scaffold and install a fully functional codebase](#locally-scaffold-and-install-a-fully-functional-codebase)
   * [Remove all Pantheon components from template and not have them reappear](#remove-all-pantheon-components-from-template-and-not-have-them-reappear)
   * [Change PHP version requirement](#change-php-version-requirement)
@@ -105,7 +105,7 @@ composer require utexas/utprof:dev-develop
 ```
 
 
-## Developer building a site on a Generic platform
+## Developer building a site on a generic platform
 
 ### Locally scaffold and install a fully functional codebase
 (With Docksal):

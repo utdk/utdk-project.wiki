@@ -7,7 +7,7 @@ This page provides step-by-step templates for common actions, such as creating a
   * [Integrate Enterprise Login](#integrate-enterprise-login)
   * [Add contributed modules/themes](#add-contributed-modulesthemes)
   * [Apply a UT Drupal Kit upstream update via the Pantheon Dashboard](#apply-a-ut-drupal-kit-upstream-update-via-the-pantheon-dashboard)
-  * [Apply an update to a root-level dependency without updating the Drupal Kit](#update-a-root-level-dependency-without-updating-the-drupal-kit)
+  * [Update to a root dependency without updating the Drupal Kit](#update-a-root-level-dependency-without-updating-the-drupal-kit)
   * [Modify root-level Composer configuration settings](#modify-root-level-composer-configuration-settings)
   * [Add custom code (theme, module, library) and version it in the codebase without changing the default gitignore](#add-custom-code--theme--module--library--and-version-it-in-the-codebase-without-changing-the-default-gitignore)
   * [Add Composer components of type "drupal-custom-module" and "drupal-custom-theme"](#add-composer-components-of-type-drupal-custom-module-and-drupal-custom-theme)

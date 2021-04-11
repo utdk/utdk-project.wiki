@@ -47,7 +47,7 @@ The `repositories` key includes:
 Individual sites are allowed to add more repository references, if needed.
 
 ### "require"
-The initial `composer.json` for a site contains a single Composer requirement, "utexas/upstream-configuration": "*". This is a local repository that contains the main references to the UT Drupal Kit kernel. See more below. The asterisk means that any available version or branch is allowed; it does throw a warning when running `composer validate`, but follows the [pattern provided by Pantheon](https://github.com/pantheon-systems/drupal-project/blob/default/composer.json).
+The initial `composer.json` for a site contains a single Composer requirement, `"utexas/upstream-configuration": "*"`. This is a local repository that contains the main references to the UT Drupal Kit kernel. See more below. The asterisk means that any available version or branch is allowed; it does throw a warning when running `composer validate`, but follows the [pattern provided by Pantheon](https://github.com/pantheon-systems/drupal-project/blob/default/composer.json).
 
 ### "conflict"
 This key can be used by developers to indicate incompatibility with certain versions of a package. See https://getcomposer.org/doc/04-schema.md#conflict . This key includes `"drupal/drupal": "*"` to establish that this repository has no conflicts with Drupal packages. 

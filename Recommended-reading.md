@@ -1,0 +1,2 @@
+- [24 Tips for using Composer efficiently](https://blog.martinhujer.cz/17-tips-for-using-composer-efficiently/), by Martin Hujer
+- [Composer aliases](https://getcomposer.org/doc/articles/aliases.md) (Composer documentation)

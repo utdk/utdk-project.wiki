@@ -97,11 +97,30 @@ composer config platform.php 7.3
 ```
 
 ### Add a shareable custom module/theme
-(We made the decision to install our ITS-provided modules, themes, and profiles as "custom" code. Therefore, steps to verify this are...)
+In some cases, you may want to create code that you can use across multiple sites. For example, you might have an organization-specific Drupal theme that provides common styling for all your UT Drupal Kit sites.
+
+The recommended way to achieve this is to host the project on https://packagist.org and retrieve it as you would any other Composer package.
+
+In order to help distinguish this from other types of packages, you can use the [composer/installers](https://github.com/composer/installers) `type` key. Currently, that project provides the following list of types:
+
 ```
-composer create-project utexas/utdk-project --stability=dev --remove-vcs --no-install && cd utdk-project
-composer require utexas/utprof:dev-develop
+drupal-core
+drupal-module
+drupal-theme
+drupal-library
+drupal-profile
+drupal-database-driver
+drupal-drush
+drupal-custom-theme
+drupal-custom-module
+drupal-custom-profile
+drupal-drupal-multisite
+drupal-console
+drupal-console-language
+drupal-config
 ```
+
+By setting the `type` to `drupal-custom-theme` for your custom theme that will be shared across multiple sites, when you retrieve it via Packagist, it will be installed in `web/themes/custom`, rather than `web/themes/contrib`.
 
 
 ### Add a site-specific custom module/theme

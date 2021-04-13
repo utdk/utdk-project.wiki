@@ -111,7 +111,12 @@ We follow a relatively new convention for organizing a Drupal codebase related t
 * Custom projects hosted via Composer go in `modules/custom`, `themes/custom`, and `profiles/custom`
 * Custom project specific to the site are located in `modules/<site-namespace>`, `themes/<site-namespace>`, `profiles/<site-namespace>`
 
+For developers using Git for version control, this pattern is enforced by directives in the [default `.gitignore`](wiki/Starting-.gitignore-directives#both-contrib-and-custom-directories-are-ignored). If you try to add a custom module in `modules/custom`, for example, it will not show as versionable code.
 
+Instead, taking the example of adding a custom module to a site:
+1. Define a machine-friendly site namespace. For a site for the University's School of Whimsy, the namespace could be simply `sow`.
+1. Using this namespace, create a directory at `web/modules/sow`.
+1. Let's say you're creating a custom Drupal module for data reporting. Using the site namespace as a prefix, your module machine name might be `sow_reporting`, which would be located in the directory `web/modules/sow/sow_reporting`.
 
 
 ## Developer building a site on a generic platform

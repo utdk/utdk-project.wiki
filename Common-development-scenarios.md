@@ -96,17 +96,22 @@ Example 2: Change the [PHP infrastructure version](https://getcomposer.org/doc/0
 composer config platform.php 7.3
 ```
 
-
-### Add custom code (theme, module, library) and version it in the codebase without changing the default .gitignore
-
-
-
 ### Add Composer components of type "drupal-custom-module" and "drupal-custom-theme"
 (We made the decision to install our ITS-provided modules, themes, and profiles as "custom" code. Therefore, steps to verify this are...)
 ```
 composer create-project utexas/utdk-project --stability=dev --remove-vcs --no-install && cd utdk-project
 composer require utexas/utprof:dev-develop
 ```
+
+
+### Add custom code (theme, module, library) and version it in the codebase without changing the default .gitignore
+We follow a relatively new convention for organizing a Drupal codebase related to the location of modules, themes, and profiles. The pattern is:
+
+* Contributed projects from drupal.org are located in `modules/contrib`, `themes/contrib`, and `profiles/contrib`
+* Custom projects hosted via Composer go in `modules/custom`, `themes/custom`, and `profiles/custom`
+* Custom project specific to the site are located in `modules/<site-namespace>`, `themes/<site-namespace>`, `profiles/<site-namespace>`
+
+
 
 
 ## Developer building a site on a generic platform

@@ -9,8 +9,8 @@ This page provides step-by-step templates for common actions, such as creating a
   * [Apply a UT Drupal Kit upstream update via the Pantheon Dashboard](#apply-a-ut-drupal-kit-upstream-update-via-the-pantheon-dashboard)
   * [Update to a root dependency without updating the Drupal Kit](#update-a-root-level-dependency-without-updating-the-drupal-kit)
   * [Modify root Composer configuration](#modify-root-composer-configuration)
-  * [Add Composer components of type "drupal-custom-module" and "drupal-custom-theme"](#add-composer-components-of-type-drupal-custom-module-and-drupal-custom-theme)
-  * [Add a custom module/theme](#add-a-custom-moduletheme)
+  * [Add a shareable custom module/theme](#add-a-shareable-custom-moduletheme)
+  * [Add a site-specific custom module/theme](#add-a-site-specific-custom-moduletheme)
 - [Developer building a site on a generic platform](#developer-building-a-site-on-a-generic-platform)
   * [Locally scaffold and install a fully functional codebase](#locally-scaffold-and-install-a-fully-functional-codebase)
   * [Remove all Pantheon components from template and not have them reappear](#remove-all-pantheon-components-from-template-and-not-have-them-reappear)
@@ -96,7 +96,7 @@ Example 2: Change the [PHP infrastructure version](https://getcomposer.org/doc/0
 composer config platform.php 7.3
 ```
 
-### Add Composer components of type "drupal-custom-module" and "drupal-custom-theme"
+### Add a shareable custom module/theme
 (We made the decision to install our ITS-provided modules, themes, and profiles as "custom" code. Therefore, steps to verify this are...)
 ```
 composer create-project utexas/utdk-project --stability=dev --remove-vcs --no-install && cd utdk-project
@@ -104,7 +104,7 @@ composer require utexas/utprof:dev-develop
 ```
 
 
-### Add a custom module/theme
+### Add a site-specific custom module/theme
 We follow a relatively new convention for organizing a Drupal codebase related to the location of modules, themes, and profiles. The pattern is:
 
 * Contributed projects from drupal.org are located in `modules/contrib`, `themes/contrib`, and `profiles/contrib`

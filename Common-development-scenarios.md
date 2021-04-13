@@ -10,7 +10,7 @@ This page provides step-by-step templates for common actions, such as creating a
   * [Update to a root dependency without updating the Drupal Kit](#update-a-root-level-dependency-without-updating-the-drupal-kit)
   * [Modify root Composer configuration](#modify-root-composer-configuration)
   * [Add Composer components of type "drupal-custom-module" and "drupal-custom-theme"](#add-composer-components-of-type-drupal-custom-module-and-drupal-custom-theme)
-  * [Add custom code, and version it, without changing the gitignore](#add-custom-code-theme-module-library-and-version-it-in-the-codebase-without-changing-the-default-gitignore)
+  * [Add a custom module/theme](#add-a-custom-moduletheme)
 - [Developer building a site on a generic platform](#developer-building-a-site-on-a-generic-platform)
   * [Locally scaffold and install a fully functional codebase](#locally-scaffold-and-install-a-fully-functional-codebase)
   * [Remove all Pantheon components from template and not have them reappear](#remove-all-pantheon-components-from-template-and-not-have-them-reappear)
@@ -104,7 +104,7 @@ composer require utexas/utprof:dev-develop
 ```
 
 
-### Add custom code (theme, module, library) and version it in the codebase without changing the default .gitignore
+### Add a custom module/theme
 We follow a relatively new convention for organizing a Drupal codebase related to the location of modules, themes, and profiles. The pattern is:
 
 * Contributed projects from drupal.org are located in `modules/contrib`, `themes/contrib`, and `profiles/contrib`

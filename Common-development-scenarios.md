@@ -120,7 +120,14 @@ drupal-console-language
 drupal-config
 ```
 
-By setting the `type` to `drupal-custom-theme` for your custom theme that will be shared across multiple sites, when you retrieve it via Packagist, it will be installed in `web/themes/custom`, rather than `web/themes/contrib`.
+By setting the `type` to `drupal-custom-theme` for your custom theme that will be shared across multiple sites, when you retrieve it via Packagist, it will be installed in `web/themes/custom`, rather than `web/themes/contrib`. 
+
+1. Create a custom Drupal theme as you normally would
+1. Add a `composer.json` file using `composer init` in the theme directory.
+1. During the prompt for `Package name (<vendor>/<name>):`, use a vendor that represents your organization, and a name that represents the project (the vendor name must not already be in use on https://packagist.org). For example, if your organization is the School of Whimsy, you could use the vendor `sow`, and the name `sow_theme`, resulting in `sow/sow_theme`.
+1. During the prompt for `Package Type (e.g. library, project, metapackage, composer-plugin) []:`, enter `drupal-custom-theme`
+1. Host your theme on a publicly available Git repository service such at Github, Gitlab, or Bitbucket.
+1. Submit your theme as a composer project on Packagist.org
 
 
 ### Add a site-specific custom module/theme

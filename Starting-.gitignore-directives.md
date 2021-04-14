@@ -64,4 +64,4 @@ This project setup uses Drupal's [core-composer-scaffold](https://github.com/dru
 Developers who want to override the default favicons may remove these ignores, replace the files, and commit those replacements to their individual codebase. They will not be overwritten by the upstream subsequently. 
 
 ## Items intentionally not ignored
-1. We do ignore the `.docksal` directory or the `.lando` file so that developers using these local development tools may commit site-specific directives to the codebase.
+1. We do **not** ignore the `.docksal` directory or the `.lando` file so that developers using these local development tools may commit site-specific directives to the codebase.

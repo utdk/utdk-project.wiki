@@ -3,7 +3,7 @@ This project template uses a local directory, `upstream-configuration/`, to hous
 ## Purpose of the upstream
 Separating the elements that make up the UT Drupal Kit kernel has the advantage of keeping ITS-specific configuration out of the root `composer.json`, which is controlled by an individual site.
 
-If sites need to modify/override the directives in `upstream-configuration`, they can do so with configuration in their root `composer.json` (examples given in [Modify root Composer configuration](wiki/Common-development-scenarios#modify-root-level-composer-configuration-settings)).
+If sites need to modify/override the directives in `upstream-configuration`, they can do so with configuration in their root `composer.json` (examples given in [Modify root Composer configuration](wiki/Common-development-scenarios#modify-root-composer-configuration)).
 
 The following visualization demonstrates how a typical Drupal Kit site will define top-level dependencies in the root `composer.json`, and how the `upstream-configuration/` directory provides the UT Drupal Kit itself, along with Drupal core and other functionality.
 

@@ -7,7 +7,8 @@ It is also designed around specific ways of scaffolding a Drupal site, based on 
 ### Topics
 - [The site root uses the `/web/` directory](#the-site-root-uses-the-web-directory)
 - [Both `/contrib/` and `/custom/` directories are ignored](#both-contrib-and-custom-directories-are-ignored)
-- [Scaffolded files are ignored](https://github.austin.utexas.edu/eis1-wcs/utdk-project/wiki/Starting-.gitignore-directives#scaffolded-files-are-ignored)
+- [Scaffolded files are ignored](#scaffolded-files-are-ignored)
+- [Items intentionally not ignored](#items-intentionally-not-ignored)
 
 ### The site root uses the `/web/` directory
 This approach is currently the most common practice for Drupal sites (https://pantheon.io/docs/nested-docroot, https://github.com/symfony/symfony-standard, and https://github.com/drupal-composer/drupal-project/blob/9.x/composer.json).
@@ -61,3 +62,6 @@ This project setup uses Drupal's [core-composer-scaffold](https://github.com/dru
 ```
 
 Developers who want to override the default favicons may remove these ignores, replace the files, and commit those replacements to their individual codebase. They will not be overwritten by the upstream subsequently. 
+
+## Items intentionally not ignored
+1. We do ignore the `.docksal` directory or the `.lando` file so that developers using these local development tools may commit site-specific directives to the codebase.

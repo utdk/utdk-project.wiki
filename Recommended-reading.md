@@ -1,2 +1,5 @@
-- [24 Tips for using Composer efficiently](https://blog.martinhujer.cz/17-tips-for-using-composer-efficiently/), by Martin Hujer
-- [Composer aliases](https://getcomposer.org/doc/articles/aliases.md) (Composer documentation)
+[24 Tips for using Composer efficiently](https://blog.martinhujer.cz/17-tips-for-using-composer-efficiently/), by Martin Hujer
+> Although most PHP developers know how to use Composer, not all of them are using it efficiently or in a best possible way. So I decided to summarize things which are important for my everyday workflow.
+
+[Composer aliases](https://getcomposer.org/doc/articles/aliases.md) (Composer documentation)
+> When you are using a VCS repository, you will only get comparable versions for branches that look like versions, such as `2.0` or `2.0.x`. For your `master` branch, you will get a `dev-master` version. If anyone wants to require the latest `dev-master`, they have a problem: Other packages may require `1.0.*`, so requiring that dev version will lead to conflicts, since dev-master does not match the `1.0.*` constraint. Enter aliases.

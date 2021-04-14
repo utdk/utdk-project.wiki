@@ -10,7 +10,6 @@
 | `README.md`                                   | `utdk-project`/ upstream | `utexas/utdk-project` (self)           | `[project-root]/README.md`
 | `composer.json`                               | `utdk-project`/ upstream | `utexas/utdk-project` (self)           | `[project-root]/composer.json`
 | `pantheon.upstream.yml`                       | `utdk-project`/ upstream | `utexas/utdk-project` (self)           | `[project-root]/pantheon.upstream.yml`
-| `settings.php`                                | `utdk-project`/ upstream | `utexas/utdk-project` (self)           | `[web-root]/sites/default/.settings.php`
 | `upstream-configuration/`                     | `utdk-project`/ upstream | `utexas/utdk-project` (self)           | `[project-root]/upstream-configuration/`
 | `.htaccess`                                   | `utdk-project`/ upstream | `utexas/utdk-project` (self)           | `[project-root]/config/.htaccess`
 | | | |
@@ -41,16 +40,15 @@
 | `.drush-lock-update`                          | `core-composer-project`  | `pantheon-systems/drupal-integrations` | `[project-root]/.drush-lock-update`                                    
 | `default.services.pantheon. preproduction.yml` | `core-composer-project`  | `pantheon-systems/drupal-integrations` | `[web-root]/sites/default/default.services.pantheon. preproduction.yml` |
 | `settings.pantheon.php`                       | `core-composer-project`  | `pantheon-systems/drupal-integrations` | `[web-root]/sites/default/settings.pantheon.php`
-| `settings.php`                                | `core-composer-project`  | `pantheon-systems/drupal-integrations` | `[web-root]/sites/default/settings.php`                                |`utexas/utdk-project`
+| `settings.php`                                | `core-composer-project`  | `pantheon-systems/drupal-integrations` | `[web-root]/sites/default/settings.php`                                |`utexas/utdk_profile`
 | | | |
-| `settings.php`                                | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/sites/default/settings.php`                                |`utexas/utdk-project`  | yes                |
-| `android-chrome-192x192.png`                  | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/android-chrome-192x192.png`
-| `android-chrome-512x512.png`                  | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/android-chrome-512x512.png`
-| `apple-touch-icon.png`                        | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/apple-touch-icon.png`
-| `browserconfig.xml`                           | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/browserconfig.xml`
-| `.gitignore`                                  | `core-composer-project`  | `utexas/utdk_profile`                  | `[project-root]/.gitignore`                                            |`utexas/utdk-project`  | yes                |
-| `favicon.ico`                                 | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/favicon.ico`
-| `mstile-150x150.png`                          | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/mstile-150x150.png`
-| `safari-pinned-tab.svg`                       | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/safari-pinned-tab.svg`
-| `site.webmanifest`                            | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/site.webmanifest`
+| `settings.php`                                | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/sites/default/settings.php`
+| `android-chrome-192x192.png`                  | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/android-chrome-192x192.png`||yes
+| `android-chrome-512x512.png`                  | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/android-chrome-512x512.png`||yes
+| `apple-touch-icon.png`                        | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/apple-touch-icon.png`||yes
+| `browserconfig.xml`                           | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/browserconfig.xml`||yes
+| `favicon.ico`                                 | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/favicon.ico`||yes
+| `mstile-150x150.png`                          | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/mstile-150x150.png`||yes
+| `safari-pinned-tab.svg`                       | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/safari-pinned-tab.svg`||yes
+| `site.webmanifest`                            | `core-composer-project`  | `utexas/utdk_profile`                  | `[web-root]/site.webmanifest`||yes
 

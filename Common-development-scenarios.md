@@ -148,19 +148,22 @@ Instead, taking the example of adding a custom module to a site:
 ## Developer building a site on a generic platform
 
 ### Locally scaffold and install a fully functional codebase
-(With Docksal):
-
+Start with the generic setup:
 ```
-composer create-project utexas/utdk-project mysite --stability=dev --remove-vcs
+composer create-project utexas/utdk-project --no-interaction
+cd utdk-project
+(cd upstream-configuration && composer require utexas/utdk_profile:^3 --no-update)
+```
+
+Without specified local tooling:
+1. Use the local web environment tooling of your choice to provide a web host and database connection
+1. Go to http://mysite.docksal and install via the UI
+
+With Docksal:
+```
 composer require utexas/utdk_localdev
 fin init && fin init-site --wcs
 ```
-
-(Without specified local tooling)
-
-1. Run `composer create-project utexas/utdk-project mysite --stability=dev --remove-vcs`
-1. Use the local web environment tooling of your choice to provide a web host and database connection
-1. Go to http://mysite.docksal and install via the UI
 
 ### Remove all Pantheon components from template and not have them reappear
 

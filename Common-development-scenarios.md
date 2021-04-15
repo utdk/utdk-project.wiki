@@ -19,7 +19,7 @@ This page provides step-by-step templates for common actions, such as creating a
 ## Developer building a site on Pantheon 
 
 ### Create a new site on Pantheon
-1. Sign in at https://pantheon.io
+1. Sign in at https://dashboard.pantheon.io/login
 1. Click "Create a new site"
 1. Choose the "University of Texas at Austin" organization
 1. Choose the "UT Drupal Kit 3" starting point
@@ -60,7 +60,7 @@ composer require drupal/restui:1.20.0
 
 ### Apply a UT Drupal Kit upstream update via the Pantheon Dashboard
 
-1. Sign in at https://pantheon.io
+1. Sign in at https://dashboard.pantheon.io/login
 1. Go to your site dashboard's `DEV` tab.
 1. Click "Apply updates"
 

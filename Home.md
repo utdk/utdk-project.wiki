@@ -7,7 +7,6 @@ The pages in this wiki summarize the design and intended use for this repository
 ## Topics
 - [Architecture decisions](wiki/Architecture-decisions)
 - [Anatomy of the root `composer.json`](wiki/Anatomy-of-the-composer.json-file)
-- [Common development scenarios](wiki/Common-development-scenarios)
 - [Glossary of terms](wiki/Glossary-of-terms)
 - [Starting `.gitignore` directives](wiki/Starting-.gitignore-directives)
 - [The `settings.php` approach](wiki/The-settings.php-approach)

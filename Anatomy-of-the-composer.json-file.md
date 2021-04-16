@@ -12,6 +12,7 @@ Developers may add contributed modules, themes, & projects, change the Composer 
 - ["require"](#require)
 - ["conflict"](#conflict)
 - ["minimum-stability": "dev"](#minimum-stability-dev)
+- ["prefer-stable":true](#prefer-stable-true)
 - ["enable-patching": true](#enable-patching-true)
 - [Core Composer Scaffold](#core-composer-scaffold)
   * ["allowed-packages"](#allowed-packages)
@@ -54,6 +55,9 @@ This key can be used by developers to indicate incompatibility with certain vers
 
 ### "minimum-stability": "dev"
 We follow patterns provided by Pantheon and Drupal here. This setting effectively means that sites can require packages that are not yet marked as "stable". This includes branches as well as tags with `alpha`, `beta`, and `rc` parameters.
+
+### "prefer-stable":true
+Prefer more stable packages over unstable ones when finding compatible stable packages is possible. See https://getcomposer.org/doc/04-schema.md#prefer-stable
 
 ### "enable-patching": true
 This configuration is required so that required dependencies may, themselves, leverage `composer-patches` and apply patches to other packages. Currently, we apply patches via `utexas/utdk_profile`.

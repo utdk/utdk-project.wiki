@@ -161,7 +161,7 @@ Without specified local tooling:
 
 With Docksal:
 ```
-composer require utexas/utdk_localdev
+composer require utexas/utdk_localdev:dev-master
 fin init && fin init-site --wcs
 ```
 

@@ -9,4 +9,4 @@ The following visualization demonstrates how a typical Drupal Kit site will defi
 
 **Click the visualization for more detail.**
 
-[![Visualization of Composer dependencies](https://drupalkit-test.its.utexas.edu/docs/_images/composer-dependencies.png)](https://drupalkit-test.its.utexas.edu/docs/dependencies/)
+[![Visualization of Composer dependencies](https://drupalkit.its.utexas.edu/docs/_images/composer-dependencies.png)](https://drupalkit.its.utexas.edu/docs/dependencies/)
